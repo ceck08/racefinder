@@ -1,17 +1,5 @@
 [
  {
-  "id": "aims-eilat-international-desert-marathon-2026-11-27-half",
-  "title": "Eilat International Desert Marathon",
-  "country": "Israele",
-  "date": "2026-11-27",
-  "distance": "half",
-  "source": "https://www.aims-worldrunning.org/races/10029.html",
-  "city": "Eilat",
-  "addedAt": "2026-11-23",
-  "website": "https://www.marathonisrael.co.il/en/event/eilat-desert-marathon/",
-  "facebook": "https://www.facebook.com/desertrun.co.il"
- },
- {
   "id": "aims-discoveries-half-marathon-2026-11-29-half",
   "title": "Discoveries Half Marathon",
   "city": "Lisbona",
