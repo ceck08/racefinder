@@ -22,6 +22,560 @@
   "facebook": "https://www.facebook.com/marathonLR"
  },
  {
+  "id": "verified-mezza-maratona-giuseppe-cerone-2026-12-08-half",
+  "title": "Mezza Maratona Giuseppe Cerone",
+  "city": "San Miniato",
+  "country": "Italia",
+  "date": "2026-12-08",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/XV%5E-Mezza-Maratona-Giuseppe-Cerone-Citta-di-San-Miniato/COD14363",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.mezzamaratonasanminiato.it/regolamento-2026.htm",
+  "registration": {
+   "status": "closed",
+   "checkedAt": "2026-12-06",
+   "closes": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-trofeo-podistico-seccagrande-2026-12-08-10",
+  "title": "Trofeo Podistico Seccagrande",
+  "city": "Ribera",
+  "country": "Italia",
+  "date": "2026-12-08",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/XVII%5E-Trofeo-Podistico-Seccagrande/COD14889",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://calendario.fidal.it/files/REGOLAMENTO%20MANIFESTO%20GARA%20SECCAGRANDE%208%20DIC.%202026%20PDF%20%281%29.pdf",
+  "registration": {
+   "status": "closed",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-chase-the-moon-queen-elizabeth-olympic-park-christmas-10k-2026-12-09-10",
+  "title": "Chase the Moon Queen Elizabeth Olympic Park Christmas 10K",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "date": "2026-12-09",
+  "distance": "10",
+  "source": "https://www.runthrough.co.uk/event/chase-the-moon-queen-elizabeth-olympic-park-christmas-run-5k-10k-december-2026",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/chase-the-moon-queen-elizabeth-olympic-park-christmas-run-5k-10k-december-2026"
+ },
+ {
+  "id": "verified-battersleigh-10k-2026-12-12-10",
+  "title": "Battersleigh 10K",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "date": "2026-12-12",
+  "distance": "10",
+  "source": "https://www.runthrough.co.uk/event/battersleigh-5k-10k-half-marathon-december-2026",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/battersleigh-5k-10k-half-marathon-december-2026"
+ },
+ {
+  "id": "verified-battersleigh-half-marathon-2026-12-12-half",
+  "title": "Battersleigh Half Marathon",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "date": "2026-12-12",
+  "distance": "half",
+  "source": "https://www.runthrough.co.uk/event/battersleigh-5k-10k-half-marathon-december-2026",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/battersleigh-5k-10k-half-marathon-december-2026"
+ },
+ {
+  "id": "verified-bokeski-marathon-sport-vision-10k-2026-12-12-10",
+  "title": "Bokeški Marathon · Sport Vision 10K",
+  "city": "Tivat",
+  "country": "Montenegro",
+  "date": "2026-12-12",
+  "distance": "10",
+  "source": "https://bokamarathon.com/en/",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://bokamarathon.com/en/trka/trka-na-10km/",
+  "registration": {
+   "status": "closed",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-run-dorney-lake-10k-2026-12-12-10",
+  "title": "Run Dorney Lake 10K",
+  "city": "Dorney",
+  "country": "Regno Unito",
+  "date": "2026-12-12",
+  "distance": "10",
+  "source": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
+  "registration": {
+   "status": "sold-out",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-run-dorney-lake-half-marathon-2026-12-12-half",
+  "title": "Run Dorney Lake Half Marathon",
+  "city": "Dorney",
+  "country": "Regno Unito",
+  "date": "2026-12-12",
+  "distance": "half",
+  "source": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
+  "registration": {
+   "status": "sold-out",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-victoria-park-10k-2026-12-12-10",
+  "title": "Victoria Park 10K",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "date": "2026-12-12",
+  "distance": "10",
+  "source": "https://www.runthrough.co.uk/event/victoria-park-half-marathon-10k-5k-december-2026",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/victoria-park-half-marathon-10k-5k-december-2026"
+ },
+ {
+  "id": "verified-victoria-park-half-marathon-2026-12-12-half",
+  "title": "Victoria Park Half Marathon",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "date": "2026-12-12",
+  "distance": "half",
+  "source": "https://www.runthrough.co.uk/event/victoria-park-half-marathon-10k-5k-december-2026",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/victoria-park-half-marathon-10k-5k-december-2026"
+ },
+ {
+  "id": "verified-13-fatica-di-ercole-cinghiale-di-erimanto-2026-12-13-half",
+  "title": "13ª Fatica di Ercole · Cinghiale di Erimanto",
+  "city": "Policoro",
+  "country": "Italia",
+  "date": "2026-12-13",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/IV%5E-13%C2%AA-Fatica-di-Ercole-Cinghiale-di-Erimanto-/COD14965",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.13faticaercole.it/"
+ },
+ {
+  "id": "verified-bokeski-marathon-siro-half-marathon-2026-12-13-half",
+  "title": "Bokeški Marathon · SIRO Half Marathon",
+  "city": "Tivat / Kotor",
+  "country": "Montenegro",
+  "date": "2026-12-13",
+  "distance": "half",
+  "source": "https://bokamarathon.com/en/",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://bokamarathon.com/en/trka/polumaraton/",
+  "registration": {
+   "status": "closed",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-invernalissima-2026-12-13-half",
+  "title": "Invernalissima",
+  "city": "Bastia Umbra",
+  "country": "Italia",
+  "date": "2026-12-13",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/XLVIII%5E-Invernalissima/COD14418",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://invernalissima.it/"
+ },
+ {
+  "id": "verified-media-maraton-de-cordoba-2026-12-13-half",
+  "title": "Media Maratón de Córdoba",
+  "city": "Cordova",
+  "country": "Spagna",
+  "date": "2026-12-13",
+  "distance": "half",
+  "source": "https://mediamaratoncordoba.es/",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://mediamaratoncordoba.es/guia-del-corredor/",
+  "registration": {
+   "status": "sold-out",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-medio-maraton-de-sevilla-2026-12-13-half",
+  "title": "Medio Maratón de Sevilla",
+  "city": "Siviglia",
+  "country": "Spagna",
+  "date": "2026-12-13",
+  "distance": "half",
+  "source": "https://www.mediomaratondesevilla.es/mms-preguntas-frecuentes",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.mediomaratondesevilla.es/"
+ },
+ {
+  "id": "verified-mezza-maratona-del-tricolore-2026-12-13-half",
+  "title": "Mezza Maratona del Tricolore",
+  "city": "Reggio Emilia",
+  "country": "Italia",
+  "date": "2026-12-13",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/III%5E-Mezza-Maratona-del-Tricolore/COD14364",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://calendario.fidal.it/files/Regolamento%20Mezza%20Maratona%20del%20Tricolore%202026.pdf#page=2",
+  "registration": {
+   "status": "closed",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-naturosa-catania-10-5-km-2026-12-13-10",
+  "title": "Naturosa Catania 10,5 km",
+  "city": "Catania",
+  "country": "Italia",
+  "date": "2026-12-13",
+  "distance": "10",
+  "source": "https://www.maratonadicatania.it/index.php/10-5km/10-5km-regolamento",
+  "distanceKm": 10.5,
+  "addedAt": "2026-12-06",
+  "website": "https://www.maratonadicatania.it/index.php/10-5km/10-5km-regolamento",
+  "registration": {
+   "status": "closed",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-naturosa-catania-half-marathon-2026-12-13-half",
+  "title": "Naturosa Catania Half Marathon",
+  "city": "Catania",
+  "country": "Italia",
+  "date": "2026-12-13",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/VIII%5E-Naturosa-Half-Marathon/COD14334",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.maratonadicatania.it/index.php/21km/21km-regolamento",
+  "registration": {
+   "status": "closed",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-pas-ras-al-port-de-valencia-2026-12-13-10",
+  "title": "Pas Ras al Port de València",
+  "city": "Valencia",
+  "country": "Spagna",
+  "date": "2026-12-13",
+  "distance": "10",
+  "source": "https://www.fdmvalencia.es/es/eventos/pas-ras-al-port-de-valencia-2026/",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.pasras.es/"
+ },
+ {
+  "id": "verified-roma-urbs-mundi-2026-12-13-10",
+  "title": "Roma Urbs Mundi",
+  "city": "Roma",
+  "country": "Italia",
+  "date": "2026-12-13",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/XXIV%5E-Roma-Urbs-Mundi/COD15068",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.romaurbsmundi.it/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://in.njuko.com/roma-urbs-mundi-2026",
+   "closes": "2026-12-13"
+  }
+ },
+ {
+  "id": "verified-salento-half-marathon-2026-12-13-half",
+  "title": "Salento Half Marathon",
+  "city": "Collepasso",
+  "country": "Italia",
+  "date": "2026-12-13",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/XL%5E-Salento-Half-Marathon-2026/COD14420",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://calendario.fidal.it/files/45Regolamento%20SalentoHalfMarathon2026.pdf"
+ },
+ {
+  "id": "verified-chase-the-moon-battersea-park-10k-2026-12-16-10",
+  "title": "Chase the Moon Battersea Park 10K",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "date": "2026-12-16",
+  "distance": "10",
+  "source": "https://www.runthrough.co.uk/event/chase-the-moon-battersea-park-5k-10k-december-2026",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/chase-the-moon-battersea-park-5k-10k-december-2026"
+ },
+ {
+  "id": "verified-regent-s-park-10k-2026-12-19-10",
+  "title": "Regent’s Park 10K",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "date": "2026-12-19",
+  "distance": "10",
+  "source": "https://www.runthrough.co.uk/event/regents-park-5k-10k-december-2026",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runthrough.co.uk/event/regents-park-5k-10k-december-2026"
+ },
+ {
+  "id": "verified-10k-arancia-di-ribera-d-o-p-2026-12-20-10",
+  "title": "10K Arancia di Ribera D.O.P.",
+  "city": "Ribera",
+  "country": "Italia",
+  "date": "2026-12-20",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/I%5E-10-Km/COD16167",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://calendario.fidal.it/files/19Regolamento%20VIII%20Half%20Marathon%20Ribera%2B10K.pdf",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/half-marathon-arancia-di-ribera-dop/book",
+   "closes": "2026-12-14"
+  }
+ },
+ {
+  "id": "verified-corrida-del-progresso-2026-12-20-half",
+  "title": "Corrida del Progresso",
+  "city": "Castel Maggiore",
+  "country": "Italia",
+  "date": "2026-12-20",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/XLVII%5E-Corrida-del-Progresso/COD14743",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://corridadelprogresso.it/halfmarathon/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/corrida-del-progresso/book",
+   "closes": "2026-12-14"
+  }
+ },
+ {
+  "id": "verified-grandapulia-71100-run-2026-12-20-10",
+  "title": "Grandapulia 71100 Run",
+  "city": "Foggia",
+  "country": "Italia",
+  "date": "2026-12-20",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/I%5E-Grandapulia-71100-Run/COD15555",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://calendario.fidal.it/files/REGOLAMENTO%20UFFICIALE%20GRANDAPULIA.pdf#page=2"
+ },
+ {
+  "id": "verified-half-marathon-arancia-di-ribera-d-o-p-2026-12-20-half",
+  "title": "Half Marathon Arancia di Ribera D.O.P.",
+  "city": "Ribera",
+  "country": "Italia",
+  "date": "2026-12-20",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/VIII%5E-Half-Marathon-Arancia-di-Ribera-D-O-P-/COD14296",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://calendario.fidal.it/files/19Regolamento%20VIII%20Half%20Marathon%20Ribera%2B10K.pdf",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/half-marathon-arancia-di-ribera-dop/book",
+   "closes": "2026-12-14"
+  }
+ },
+ {
+  "id": "verified-la-pisanina-mezza-maratona-di-pisa-2026-12-20-half",
+  "title": "La Pisanina · Mezza Maratona di Pisa",
+  "city": "Pisa",
+  "country": "Italia",
+  "date": "2026-12-20",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/XIX%5E-Mezza-Maratona-di-Pisa-La-Pisanina/COD14398",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://maratonadipisa.com/regolamento-pisanina/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/maratonadipisa/book"
+  }
+ },
+ {
+  "id": "verified-maratonina-della-citta-murata-2026-12-20-half",
+  "title": "Maratonina della Città Murata",
+  "city": "Cittadella",
+  "country": "Italia",
+  "date": "2026-12-20",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/XX%5E-Maratonina-della-Citta-Murata/COD14267",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.maratoneticittadellesi.it/maratonina-citta-murata/",
+  "registration": {
+   "status": "sold-out",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-media-maraton-sevilla-los-palacios-2026-12-20-half",
+  "title": "Media Maratón Sevilla–Los Palacios",
+  "city": "Siviglia / Los Palacios y Villafranca",
+  "country": "Spagna",
+  "date": "2026-12-20",
+  "distance": "half",
+  "source": "https://mediamaraton.lospalacios.org/",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://mediamaraton.lospalacios.org/",
+  "registration": {
+   "status": "closed",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-media-maraton-de-vitoria-gasteiz-2026-12-20-half",
+  "title": "Media Maratón de Vitoria-Gasteiz",
+  "city": "Vitoria-Gasteiz",
+  "country": "Spagna",
+  "date": "2026-12-20",
+  "distance": "half",
+  "source": "https://www.mediamaratonvitoriagasteiz.com/reglamento/",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06",
+  "website": "https://www.mediamaratonvitoriagasteiz.com/inscripciones-agotadas/",
+  "registration": {
+   "status": "sold-out",
+   "checkedAt": "2026-12-06"
+  }
+ },
+ {
+  "id": "verified-urbana-internacional-iurreta-10k-2026-12-20-10",
+  "title": "Urbana Internacional Iurreta 10K",
+  "city": "Iurreta",
+  "country": "Spagna",
+  "date": "2026-12-20",
+  "distance": "10",
+  "source": "https://atletismorfea.es/calendario/campeonato/lxii-urbana-internacional-iurreta-10k",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://inscripcion.kirolprobak.com/inscripcion/xlii-iurreta-hiri-proba-urbana-iurreta-10k/"
+ },
+ {
+  "id": "verified-corrida-de-houilles-la-populaire-2026-12-27-10",
+  "title": "Corrida de Houilles · La Populaire",
+  "city": "Houilles",
+  "country": "Francia",
+  "date": "2026-12-27",
+  "distance": "10",
+  "source": "https://www.corrida-de-houilles.fr/en/",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.corrida-de-houilles.fr/en/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://protiming.fr/events/8487-corrida-de-houilles/tickets/25086",
+   "closes": "2026-12-13"
+  }
+ },
+ {
+  "id": "verified-forio-in-corsa-2026-12-27-10",
+  "title": "Forio in Corsa",
+  "city": "Forio",
+  "country": "Italia",
+  "date": "2026-12-27",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/XXI%5E-Forio-In-Corsa/COD15369",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.camelotsport.it/site/evento?id=852",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.camelotsport.it/site/evento?id=852",
+   "closes": "2026-12-24"
+  }
+ },
+ {
+  "id": "verified-atleticom-we-run-rome-2026-12-31-10",
+  "title": "Atleticom We Run Rome",
+  "city": "Roma",
+  "country": "Italia",
+  "date": "2026-12-31",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/XV%5E-Atleticom-We-Run-Rome/COD14808",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.werunrome.it/iscrizioni",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://iscrizioni.asdatleticom.it/inscripcion/10k-we-run-rome-2026-competitiva/inscripcion_fidal/"
+  }
+ },
+ {
+  "id": "verified-b100-cursa-dels-nassos-2026-12-31-10",
+  "title": "B100 Cursa dels Nassos",
+  "city": "Barcellona",
+  "country": "Spagna",
+  "date": "2026-12-31",
+  "distance": "10",
+  "source": "https://www.cursadenassos.barcelona/en/the-race/rules2",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.cursadenassos.barcelona/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://xipgroc.cat/ca/curses/Nassos2026/10k/inscripcio/cursa"
+  }
+ },
+ {
+  "id": "verified-san-silvestre-vallecana-popular-2026-12-31-10",
+  "title": "San Silvestre Vallecana Popular",
+  "city": "Madrid",
+  "country": "Spagna",
+  "date": "2026-12-31",
+  "distance": "10",
+  "source": "https://www.sansilvestrevallecana.com/reglamento_popular.php",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.sansilvestrevallecana.com/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.sansilvestrevallecana.com/inscripcion_popular.php",
+   "closes": "2026-12-23"
+  }
+ },
+ {
   "id": "aims-neujahrsmarathon-zurich-2027-01-01-half",
   "title": "Neujahrsmarathon Zürich",
   "city": "Zurigo",
@@ -44,6 +598,23 @@
   "website": "https://www.dragonero.org"
  },
  {
+  "id": "verified-diecimila-sul-brembo-2027-01-06-10",
+  "title": "Diecimila sul Brembo",
+  "city": "Dalmine",
+  "country": "Italia",
+  "date": "2027-01-06",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/V%5E-Diecimila-sul-Brembo/COD16775",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.runnersbergamo.it/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/mezza-maratona-sul-brembo/book"
+  }
+ },
+ {
   "id": "fidal-mezza-maratona-sul-brembo-2027-01-06-half",
   "title": "Mezza Maratona sul Brembo",
   "city": "Dalmine",
@@ -53,7 +624,12 @@
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975,
   "website": "https://www.runnersbergamo.it/",
-  "facebook": "https://www.facebook.com/AsdRunnersBergamo"
+  "facebook": "https://www.facebook.com/AsdRunnersBergamo",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/mezza-maratona-sul-brembo/book"
+  }
  },
  {
   "id": "aims-polarnight-marathon-2027-01-09-half",
@@ -98,7 +674,47 @@
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975,
   "website": "https://www.stragardalake.com/",
-  "facebook": "https://www.facebook.com/people/Stragardalake-Run-your-dream/61578406145952"
+  "facebook": "https://www.facebook.com/people/Stragardalake-Run-your-dream/61578406145952",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/stragardalake/book"
+  }
+ },
+ {
+  "id": "verified-stragardalake-10k-2027-01-10-10",
+  "title": "StraGardaLake 10K",
+  "city": "Desenzano del Garda",
+  "country": "Italia",
+  "date": "2027-01-10",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/II%5E-StraGardaLake-Run-Your-Dream-10K/COD16815",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.stragardalake.com/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/stragardalake/book"
+  }
+ },
+ {
+  "id": "verified-losa-experience-10k-2027-01-17-10",
+  "title": "LOSA Experience 10K",
+  "city": "Arconate",
+  "country": "Italia",
+  "date": "2027-01-17",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/I%5E-Losa-Experience-10K/COD16838",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://losaexperience.it/10k/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.racedata.it/Events/Details/125",
+   "closes": "2027-01-14"
+  }
  },
  {
   "id": "fidal-losa-experience-21k-half-marathon-2027-01-17-half",
@@ -109,7 +725,13 @@
   "distance": "half",
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975,
-  "website": "https://www.losaexperience.it/"
+  "website": "https://losaexperience.it/21k/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.racedata.it/Events/Details/127",
+   "closes": "2027-01-14"
+  }
  },
  {
   "id": "fidal-mangia-s-straragusa-2027-01-17-half",
@@ -135,6 +757,22 @@
   "facebook": "https://www.facebook.com/10KMontmartre"
  },
  {
+  "id": "fidal-agnolotto-half-marathon-2027-02-21-half",
+  "title": "Agnolotto Half Marathon",
+  "city": "Trecate",
+  "country": "Italia",
+  "date": "2027-01-24",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/III%5E-Agnolotto-Half-Marathon-di-San-Gaudenzio/COD16848",
+  "distanceKm": 21.0975,
+  "website": "https://www.agnolottohalfmarathon.it/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/events/san-gaudenzio-agnolotto-half-marathon/book"
+  }
+ },
+ {
   "id": "aims-bank-of-cyprus-nicosia-marathon-2027-01-24-half",
   "title": "Bank of Cyprus Nicosia Marathon",
   "city": "Nicosia",
@@ -157,6 +795,23 @@
   "website": "https://montecatinimarathonasd.com"
  },
  {
+  "id": "verified-immobiliare-gaia-10k-2027-01-24-10",
+  "title": "Immobiliare Gaia 10K",
+  "city": "Trecate",
+  "country": "Italia",
+  "date": "2027-01-24",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/I%5E-Immobiliare-Gaia-10k/COD16831",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.agnolottohalfmarathon.it/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/events/san-gaudenzio-agnolotto-half-marathon/book"
+  }
+ },
+ {
   "id": "aims-mitja-marato-internacional-vila-de-santa-pola-2027-01-24-half",
   "title": "Mitja Marató Internacional Vila de Santa Pola",
   "city": "Santa Pola",
@@ -166,18 +821,6 @@
   "source": "https://www.aims-worldrunning.org/races/639.html",
   "website": "https://www.mitjasantapola.com",
   "facebook": "https://www.facebook.com/MitjaMaratoSantaPola"
- },
- {
-  "id": "fidal-novara-half-marathon-2027-01-24-half",
-  "title": "Novara Half Marathon",
-  "city": "Novara",
-  "country": "Italia",
-  "date": "2027-01-24",
-  "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975,
-  "website": "https://www.circuitorunning.it",
-  "facebook": "https://www.facebook.com/circuitorunning"
  },
  {
   "id": "fidal-valli-e-pinete-ravenna-21k-2027-01-24-half",
@@ -201,7 +844,12 @@
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975,
   "website": "https://www.irunvicenza.com/irun21-la-mezza-maratona-di-vicenza/",
-  "facebook": "https://www.facebook.com/runningvicenza"
+  "facebook": "https://www.facebook.com/runningvicenza",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.raceup.org/it/event/irun21-la-mezza-di-vicenza-2027-01-24-vicenza"
+  }
  },
  {
   "id": "malta-10k-national-championships-ta-qali-2027-01-29-10",
@@ -213,6 +861,17 @@
   "source": "https://athleticsmalta.com/wp-content/uploads/2026/10/2027-Road-Running-Calendar-FINAL-1.pdf",
   "website": "https://athleticsmalta.com",
   "facebook": "https://www.facebook.com/AthleticsMalta"
+ },
+ {
+  "id": "verified-portofino-run-2027-01-30-10",
+  "title": "Portofino Run",
+  "city": "Rapallo",
+  "country": "Italia",
+  "date": "2027-01-30",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/XIV%5E-Portofino-Run/COD16777",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06"
  },
  {
   "id": "fidal-bergamo-half-marathon-2027-01-31-half",
@@ -227,6 +886,40 @@
   "facebook": "https://www.facebook.com/followyourpassionita"
  },
  {
+  "id": "verified-corri-garda-10-km-2027-01-31-10",
+  "title": "Corri Garda 10 km",
+  "city": "Garda",
+  "country": "Italia",
+  "date": "2027-01-31",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/II%5E-Corri-Garda-10-km/COD16734",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.lamezzadigarda.org/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.lamezzadigarda.org/iscrizioni"
+  }
+ },
+ {
+  "id": "verified-faenza-10-km-2027-01-31-10",
+  "title": "Faenza 10 km",
+  "city": "Faenza",
+  "country": "Italia",
+  "date": "2027-01-31",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/II%5E-Faenza-10KM/COD16799",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.faenzahalfmarathon.com/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.racedata.it/Events/Details/138"
+  }
+ },
+ {
   "id": "fidal-faenza-half-marathon-2027-01-31-half",
   "title": "Faenza Half Marathon",
   "city": "Faenza",
@@ -235,8 +928,13 @@
   "distance": "half",
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975,
-  "website": "https://www.faenzahalfmarathon.com",
-  "facebook": "https://www.facebook.com/profile.php?id=61566785147957"
+  "website": "https://www.faenzahalfmarathon.com/",
+  "facebook": "https://www.facebook.com/profile.php?id=61566785147957",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.racedata.it/Events/Details/137"
+  }
  },
  {
   "id": "aims-funchal-marathon-2027-01-31-half",
@@ -248,6 +946,17 @@
   "source": "https://www.aims-worldrunning.org/races/10131.html",
   "website": "https://www.madeiramarathon.com",
   "facebook": "https://www.facebook.com/funchalmarathon"
+ },
+ {
+  "id": "verified-gennaiola-2027-01-31-10",
+  "title": "Gennaiola",
+  "city": "Assisi",
+  "country": "Italia",
+  "date": "2027-01-31",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/XLIII%5E-Gennaiola/COD16730",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06"
  },
  {
   "id": "aims-johannesbad-thermen-marathon-2027-01-31-half",
@@ -269,7 +978,12 @@
   "distance": "half",
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975,
-  "website": "https://www.lamezzadigarda.org"
+  "website": "https://www.lamezzadigarda.org/",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.lamezzadigarda.org/iscrizioni"
+  }
  },
  {
   "id": "fidal-maratonina-dello-jonio-2027-01-31-half",
@@ -282,6 +996,17 @@
   "distanceKm": 21.0975,
   "website": "https://www.atleticagallipoli.com",
   "facebook": "https://www.facebook.com/maratoninadellojoniogallipoli"
+ },
+ {
+  "id": "verified-memorial-franco-de-maio-2027-01-31-10",
+  "title": "Memorial Franco De Maio",
+  "city": "Nocera Inferiore",
+  "country": "Italia",
+  "date": "2027-01-31",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/XXVI%5E-Memorial-Franco-De-Maio/COD16385",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06"
  },
  {
   "id": "fidal-mezza-maratona-int-le-delle-due-perle-2027-01-31-half",
@@ -308,6 +1033,24 @@
   "facebook": "https://www.facebook.com/mezzaciociara"
  },
  {
+  "id": "fidal-novara-half-marathon-2027-01-24-half",
+  "title": "Novara Half Marathon",
+  "city": "Novara",
+  "country": "Italia",
+  "date": "2027-01-31",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/VI%5E-Novara-Half-Marathon/COD16150",
+  "distanceKm": 21.0975,
+  "website": "https://www.circuitorunning.it/programma-nhm",
+  "facebook": "https://www.facebook.com/circuitorunning",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/novara-half-marathon/book",
+   "closes": "2027-01-28"
+  }
+ },
+ {
   "id": "fidal-nuceria-paganorum-half-marathon-xxiv-memorial-franco-de-maio-2027-01-31-half",
   "title": "Nuceria Paganorum Half Marathon - XXIV Memorial Franco De Maio",
   "city": "Nocera Inferiore",
@@ -318,6 +1061,35 @@
   "distanceKm": 21.0975,
   "website": "https://www.nphm.it",
   "facebook": "https://www.facebook.com/AsdNocerarunnersfolgore"
+ },
+ {
+  "id": "verified-san-gaudenzio-run-2027-01-31-10",
+  "title": "San Gaudenzio Run",
+  "city": "Novara",
+  "country": "Italia",
+  "date": "2027-01-31",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/VI%5E-San-Gaudenzio-Run/COD16630",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.circuitorunning.it/programma-nhm",
+  "registration": {
+   "status": "open",
+   "checkedAt": "2026-12-06",
+   "url": "https://www.endu.net/it/events/novara-half-marathon/book",
+   "closes": "2027-01-28"
+  }
+ },
+ {
+  "id": "verified-trofeo-carnevale-di-acireale-2027-01-31-10",
+  "title": "Trofeo Carnevale di Acireale",
+  "city": "Acireale",
+  "country": "Italia",
+  "date": "2027-01-31",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/Trofeo-Carnevale-di-Acireale/COD16693",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06"
  },
  {
   "id": "piemonte-1a-speedrun-2027-02-07-10",
@@ -386,6 +1158,17 @@
   "distanceKm": 21.0975,
   "website": "https://rovigoinlove.it",
   "facebook": "https://www.facebook.com/Rovigoinlove"
+ },
+ {
+  "id": "verified-sempredicorsa-forli-half-marathon-2027-02-07-half",
+  "title": "Sempredicorsa Forlì Half Marathon",
+  "city": "Forlì",
+  "country": "Italia",
+  "date": "2027-02-07",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/I%5E-Sempredicorsa-Forli-Half-Marathon/COD16189",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06"
  },
  {
   "id": "piemonte-7a-arona-10k-2027-02-14-10",
@@ -493,16 +1276,6 @@
   "facebook": "https://www.facebook.com/Whitemarblemarathon"
  },
  {
-  "id": "fidal-agnolotto-half-marathon-2027-02-21-half",
-  "title": "Agnolotto Half Marathon",
-  "city": "Trecate",
-  "country": "Italia",
-  "date": "2027-02-21",
-  "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975
- },
- {
   "id": "fidal-coelmo-napoli-city-half-marathon-2027-02-21-half",
   "title": "COELMO Napoli City Half Marathon",
   "city": "Napoli",
@@ -512,7 +1285,10 @@
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975,
   "website": "https://www.napolirunning.com",
-  "facebook": "https://www.facebook.com/napolirunning"
+  "facebook": "https://www.facebook.com/napolirunning",
+  "previousIds": [
+   "aims-napoli-city-half-marathon-2027-02-21-half"
+  ]
  },
  {
   "id": "malta-caritas-10k-2027-02-21-10",
@@ -570,18 +1346,6 @@
   "distanceKm": 21.0975,
   "website": "https://www.maratonadisanvalentino.it",
   "facebook": "https://www.facebook.com/maratona.disanvalentino"
- },
- {
-  "id": "aims-napoli-city-half-marathon-2027-02-21-half",
-  "title": "Napoli City Half Marathon",
-  "country": "Italia",
-  "date": "2027-02-21",
-  "distance": "half",
-  "source": "https://www.aims-worldrunning.org/races/10060.html",
-  "city": "Napoli",
-  "addedAt": "2026-11-23",
-  "website": "https://www.napolirunning.com",
-  "facebook": "https://www.facebook.com/napolirunning"
  },
  {
   "id": "salso-fidenza-2027",
@@ -676,6 +1440,17 @@
   "facebook": "https://www.facebook.com/themaltamarathon"
  },
  {
+  "id": "verified-maratonina-citta-di-lecco-2027-02-28-half",
+  "title": "Maratonina Città di Lecco",
+  "city": "Lecco",
+  "country": "Italia",
+  "date": "2027-02-28",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/XVIII%5E-Maratonina-Citta-di-Lecco/COD16742",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06"
+ },
+ {
   "id": "fidal-maratonina-del-golfo-2027-02-28-half",
   "title": "Maratonina del Golfo",
   "city": "Gela",
@@ -732,15 +1507,27 @@
   "facebook": "https://www.facebook.com/MaratonaDeLisboa"
  },
  {
+  "id": "verified-lago-maggiore-10k-2027-03-07-10",
+  "title": "Lago Maggiore 10K",
+  "city": "Verbania",
+  "country": "Italia",
+  "date": "2027-03-07",
+  "distance": "10",
+  "source": "https://lmhm.it/it/10-k/",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://lmhm.it/it/10-k/"
+ },
+ {
   "id": "fidal-lago-maggiore-half-marathon-mezza-maratona-xix-2027-03-07-half",
   "title": "Lago Maggiore Half Marathon - Mezza Maratona XIX",
   "city": "Verbania",
   "country": "Italia",
   "date": "2027-03-07",
   "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
+  "source": "https://lmhm.it/it/21k/",
   "distanceKm": 21.0975,
-  "website": "https://lmhm.it",
+  "website": "https://lmhm.it/it/21k/",
   "facebook": "https://www.facebook.com/lagomaggiorehalfmarathon"
  },
  {
@@ -778,16 +1565,15 @@
   "distanceKm": 21.0975
  },
  {
-  "id": "fidal-mezza-di-primavera-2027-03-07-half",
-  "title": "Mezza di Primavera",
-  "city": "Ciriè",
+  "id": "verified-mezza-maratona-citta-di-imperia-2027-03-07-half",
+  "title": "Mezza Maratona Città di Imperia",
+  "city": "Imperia",
   "country": "Italia",
   "date": "2027-03-07",
   "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
+  "source": "https://www.fidal.it/calendario/XV%5E-Mezza-Maratona-Citta-di-Imperia/COD16509",
   "distanceKm": 21.0975,
-  "website": "https://www.equilibrarunningteam.it",
-  "facebook": "https://www.facebook.com/equilibrarunningteam"
+  "addedAt": "2026-12-06"
  },
  {
   "id": "fidal-run-for-life-21km-2027-03-07-half",
@@ -894,6 +1680,16 @@
   "distanceKm": 21.0975
  },
  {
+  "id": "fidal-mezza-maratona-21k-tra-storia-e-natura-2027-03-21-half",
+  "title": "Mezza Maratona “21k tra Storia e Natura”",
+  "city": "ACAYA",
+  "country": "Italia",
+  "date": "2027-03-14",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/IV%5E-Mezza-Maratona-%E2%80%9C21k-tra-Storia-e-Natura%E2%80%9D/COD16024",
+  "distanceKm": 21.0975
+ },
+ {
   "id": "fidal-scarpadoro-half-marathon-2027-03-14-half",
   "title": "Scarpadoro Half Marathon",
   "city": "Vigevano",
@@ -955,6 +1751,28 @@
   "distanceKm": 10.1
  },
  {
+  "id": "verified-cervia-run-10k-2027-03-21-10",
+  "title": "Cervia Run 10K",
+  "city": "Cervia",
+  "country": "Italia",
+  "date": "2027-03-21",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/IV%5E-Cervia-Run-(10-km)/COD16748",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06"
+ },
+ {
+  "id": "verified-cervia-run-mezza-maratona-2027-03-21-half",
+  "title": "Cervia Run · Mezza Maratona",
+  "city": "Cervia",
+  "country": "Italia",
+  "date": "2027-03-21",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/IV%5E-Cervia-Run-(21-0975-km)/COD16188",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06"
+ },
+ {
   "id": "fidal-dogi-s-half-marathon-2027-03-21-half",
   "title": "Dogi's Half Marathon",
   "city": "Dolo",
@@ -964,6 +1782,39 @@
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975,
   "website": "https://www.dogishalfmarathon.it/"
+ },
+ {
+  "id": "verified-half-marathon-vinci-2027-03-21-half",
+  "title": "Half Marathon Vinci",
+  "city": "Vinci",
+  "country": "Italia",
+  "date": "2027-03-21",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/I%5E-Half-Marathon-Vinci/COD16623",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06"
+ },
+ {
+  "id": "verified-la-10-di-reggio-2027-03-21-10",
+  "title": "La 10 di Reggio",
+  "city": "Reggio nell’Emilia",
+  "country": "Italia",
+  "date": "2027-03-21",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/IV%5E-La-10-di-Reggio/COD16497",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06"
+ },
+ {
+  "id": "verified-la-21-di-reggio-2027-03-21-half",
+  "title": "La 21 di Reggio",
+  "city": "Reggio nell’Emilia",
+  "country": "Italia",
+  "date": "2027-03-21",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/IX%5E-La-21-di-Reggio/COD16498",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06"
  },
  {
   "id": "malta-la-vallette-marathon-2027-03-21-10",
@@ -995,19 +1846,20 @@
   "website": "https://www.lavalettemarathon.com"
  },
  {
+  "id": "verified-marathon-vinci-10k-2027-03-21-10",
+  "title": "Marathon Vinci 10K",
+  "city": "Vinci",
+  "country": "Italia",
+  "date": "2027-03-21",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/I%5E-10k-Marathon-Vinci/COD16342",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06"
+ },
+ {
   "id": "fidal-mezza-maratona-di-agrigento-2027-03-21-half",
   "title": "Mezza Maratona di Agrigento",
   "city": "Agrigento",
-  "country": "Italia",
-  "date": "2027-03-21",
-  "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975
- },
- {
-  "id": "fidal-mezza-maratona-21k-tra-storia-e-natura-2027-03-21-half",
-  "title": "Mezza Maratona “21k tra Storia e Natura”",
-  "city": "ACAYA",
   "country": "Italia",
   "date": "2027-03-21",
   "distance": "half",
@@ -1257,6 +2109,18 @@
   "distanceKm": 21.0975
  },
  {
+  "id": "verified-due-laghi-10k-2027-04-11-10",
+  "title": "Due Laghi 10K",
+  "city": "Gravellona Toce",
+  "country": "Italia",
+  "date": "2027-04-11",
+  "distance": "10",
+  "source": "https://mezza2laghi.it/it/10km/",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://mezza2laghi.it/it/10km/"
+ },
+ {
   "id": "fidal-la-mezza-di-torino-2027-04-11-half",
   "title": "La Mezza di Torino",
   "city": "Torino",
@@ -1283,8 +2147,9 @@
   "country": "Italia",
   "date": "2027-04-11",
   "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975
+  "source": "https://www.fidal.it/calendario/XXVIII%5E-Mezza-Due-Laghi-Mezza-Maratona/COD16010",
+  "distanceKm": 21.0975,
+  "website": "https://mezza2laghi.it/it/mezza-maratona/"
  },
  {
   "id": "fidal-mezza-maratona-dei-fiori-2027-04-11-half",
@@ -1303,8 +2168,9 @@
   "country": "Italia",
   "date": "2027-04-11",
   "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975
+  "source": "https://www.fidal.it/calendario/I%5E-Mezza-Maratona-dei-Laghi/COD16055",
+  "distanceKm": 21.0975,
+  "website": "https://maratonadeilaghi.it/regolamento-pisanina/"
  },
  {
   "id": "aims-patras-half-marathon-2027-04-11-half",
@@ -1355,6 +2221,28 @@
   "distance": "half",
   "source": "https://www.superhalfs.com/en/",
   "website": "https://www.superhalfs.com/en/"
+ },
+ {
+  "id": "verified-eset-dkrace-10-km-2027-04-18-10",
+  "title": "ESET DKRace 10 km",
+  "city": "Monza",
+  "country": "Italia",
+  "date": "2027-04-18",
+  "distance": "10",
+  "source": "https://www.fidal.it/calendario/VII%5E-ESET-DKRace/COD16700",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06"
+ },
+ {
+  "id": "verified-eset-dkrace-half-marathon-2027-04-18-half",
+  "title": "ESET DKRace Half Marathon",
+  "city": "Monza",
+  "country": "Italia",
+  "date": "2027-04-18",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/I%5E-ESET-DKRace-HM/COD16482",
+  "distanceKm": 21.0975,
+  "addedAt": "2026-12-06"
  },
  {
   "id": "fidal-kormed-21100-varese-half-marathon-2027-04-18-half",
@@ -1850,6 +2738,32 @@
   "distanceKm": 11.0
  },
  {
+  "id": "verified-jesolo-moonlight-10k-non-competitiva-2027-05-15-10",
+  "title": "Jesolo Moonlight 10K non competitiva",
+  "city": "Jesolo",
+  "country": "Italia",
+  "date": "2027-05-15",
+  "distance": "10",
+  "source": "https://www.moonlighthalfmarathon.it/en/press-release/84-b-2026/85-a-press-office/509-the-16th-jesolo-moonlight-half-marathon-10k-has-a-new-date",
+  "distanceKm": 10,
+  "addedAt": "2026-12-06",
+  "website": "https://www.moonlighthalfmarathon.it/"
+ },
+ {
+  "id": "fidal-jesolo-moonlight-half-marathon-2027-05-22-half",
+  "title": "Jesolo Moonlight Half Marathon",
+  "city": "Jesolo",
+  "country": "Italia",
+  "date": "2027-05-15",
+  "distance": "half",
+  "source": "https://www.moonlighthalfmarathon.it/en/press-release/84-b-2026/85-a-press-office/509-the-16th-jesolo-moonlight-half-marathon-10k-has-a-new-date",
+  "distanceKm": 21.0975,
+  "website": "https://www.moonlighthalfmarathon.it/it/21k",
+  "previousIds": [
+   "aims-moonlight-half-marathon-2027-05-15-half"
+  ]
+ },
+ {
   "id": "event-mattoni-running-festival-karlovy-vary-2027-05-15-half",
   "title": "Mattoni Running Festival Karlovy Vary",
   "city": "Karlovy Vary",
@@ -1858,17 +2772,6 @@
   "distance": "half",
   "source": "https://www.runczech.com/en/events?selected_year=2027",
   "website": "https://www.runczech.com/en/events?selected_year=2027"
- },
- {
-  "id": "aims-moonlight-half-marathon-2027-05-15-half",
-  "title": "Moonlight Half Marathon",
-  "country": "Italia",
-  "date": "2027-05-15",
-  "distance": "half",
-  "source": "https://www.aims-worldrunning.org/races/10049.html",
-  "city": "Cavallino-Treporti",
-  "addedAt": "2026-11-23",
-  "website": "https://www.moonlighthalfmarathon.it"
  },
  {
   "id": "aims-three-hearts-marathon-2027-05-15-half",
@@ -1966,16 +2869,6 @@
   "city": "Forlì",
   "country": "Italia",
   "date": "2027-05-16",
-  "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975
- },
- {
-  "id": "fidal-jesolo-moonlight-half-marathon-2027-05-22-half",
-  "title": "Jesolo Moonlight Half Marathon",
-  "city": "Jesolo",
-  "country": "Italia",
-  "date": "2027-05-22",
   "distance": "half",
   "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
   "distanceKm": 21.0975
@@ -2764,6 +3657,17 @@
   "distanceKm": 21.0975
  },
  {
+  "id": "fidal-half-marathon-lago-d-orta-2027-10-10-half",
+  "title": "Half Marathon Lago d'Orta",
+  "city": "Gozzano",
+  "country": "Italia",
+  "date": "2027-10-03",
+  "distance": "half",
+  "source": "https://www.circuitorunning.it/",
+  "distanceKm": 21.0975,
+  "website": "https://www.circuitorunning.it/"
+ },
+ {
   "id": "fidal-mantova-half-marathon-2027-10-03-half",
   "title": "Mantova Half Marathon",
   "city": "Mantova",
@@ -2826,26 +3730,6 @@
   "id": "fidal-corripavia-half-marathon-2027-10-10-half",
   "title": "Corripavia Half Marathon",
   "city": "Pavia",
-  "country": "Italia",
-  "date": "2027-10-10",
-  "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975
- },
- {
-  "id": "fidal-go-go-half-marathon-maratonina-transfrontaliera-citta-di-gorizia-2027-10-10-half",
-  "title": "GO&GO Half Marathon - Maratonina Transfrontaliera Citta' di Gorizia",
-  "city": "Gorizia",
-  "country": "Italia",
-  "date": "2027-10-10",
-  "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975
- },
- {
-  "id": "fidal-half-marathon-lago-d-orta-2027-10-10-half",
-  "title": "Half Marathon Lago d'Orta",
-  "city": "Gozzano",
   "country": "Italia",
   "date": "2027-10-10",
   "distance": "half",
@@ -3321,6 +4205,16 @@
   "distanceKm": 21.0975
  },
  {
+  "id": "fidal-mezza-maratona-delle-due-province-siracusa-ragusa-2027-11-14-half",
+  "title": "Mezza Maratona delle due Province (Siracusa - Ragusa)",
+  "city": "Rosolini",
+  "country": "Italia",
+  "date": "2027-11-07",
+  "distance": "half",
+  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2026%20novembre.pdf#page=6",
+  "distanceKm": 21.0975
+ },
+ {
   "id": "fidal-padenghe-half-marathon-2027-11-07-half",
   "title": "Padenghe Half Marathon",
   "city": "Padenghe sul Garda",
@@ -3392,16 +4286,6 @@
   "id": "fidal-mezza-maratona-della-grecia-salentina-2027-11-14-half",
   "title": "Mezza Maratona della Grecia Salentina",
   "city": "Calimera",
-  "country": "Italia",
-  "date": "2027-11-14",
-  "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
-  "distanceKm": 21.0975
- },
- {
-  "id": "fidal-mezza-maratona-delle-due-province-siracusa-ragusa-2027-11-14-half",
-  "title": "Mezza Maratona delle due Province (Siracusa - Ragusa)",
-  "city": "Rosolini",
   "country": "Italia",
   "date": "2027-11-14",
   "distance": "half",
@@ -3518,6 +4402,16 @@
   "distance": "half",
   "source": "https://www.aims-worldrunning.org/races/10360.html",
   "website": "https://www.ringrunningseries.com"
+ },
+ {
+  "id": "fidal-go-go-half-marathon-maratonina-transfrontaliera-citta-di-gorizia-2027-10-10-half",
+  "title": "GO&GO Half Marathon - Maratonina Transfrontaliera Citta' di Gorizia",
+  "city": "Gorizia",
+  "country": "Italia",
+  "date": "2027-11-28",
+  "distance": "half",
+  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2026%20novembre.pdf#page=6",
+  "distanceKm": 21.0975
  },
  {
   "id": "fidal-half-marathon-francavilla-al-mare-2027-11-28-half",

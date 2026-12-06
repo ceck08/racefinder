@@ -5,7 +5,7 @@ Fonte attiva: calendario AIMS (gare europee di categoria mezza maratona
 o con 10 km nel nome, sole edizioni con data confermata).
 
 Regole:
-- nessun doppione (id, URL fonte, nome+data);
+- nessun doppione (id, oppure fonte o nome per data, Paese e distanza);
 - le schede nuove ricevono addedAt con la data del giorno;
 - la citta' viene riconosciuta dal titolo usando le citta' gia' note
   nel catalogo; se non riconosciuta resta assente;
@@ -108,6 +108,29 @@ def guess_city(title, known_cities):
     return None
 
 
+def slot(race):
+    """Distinguish editions, countries and distances at the same event."""
+    return race["date"], race["country"], race["distance"]
+
+
+def source_key(race):
+    return race.get("source"), slot(race)
+
+
+def is_duplicate(race, name_slots):
+    title = norm(race["title"])
+    same_slot = slot(race)
+    return any(
+        same_slot == existing_slot and (
+            title == existing or (
+                len(title) > 8 and len(existing) > 8
+                and (title in existing or existing in title)
+            )
+        )
+        for existing, existing_slot in name_slots
+    )
+
+
 def main():
     races = json.loads(CATALOG.read_text())
     before = len(races)
@@ -118,25 +141,15 @@ def main():
 
     known_cities = {r["city"] for r in races if r.get("city")}
     ids = {r["id"] for r in races}
-    sources = {r.get("source") for r in races}
-    name_dates = {(norm(r["title"]), r["date"]) for r in races}
-
-    def is_duplicate(r):
-        n = norm(r["title"])
-        if (n, r["date"]) in name_dates:
-            return True
-        # stessa gara con titolo leggermente diverso (sponsor, edizione):
-        # un titolo contiene l'altro, stessa data e stesso Paese
-        for (existing, d) in name_dates:
-            if d == r["date"] and len(n) > 8 and len(existing) > 8 \
-                    and (n in existing or existing in n):
-                return True
-        return False
+    sources = {source_key(r) for r in races if r.get("source")}
+    name_slots = {(norm(r["title"]), slot(r)) for r in races}
 
     # 2. AIMS: aggiungi solo le novita'
     added = 0
     for r in parse_aims(fetch(AIMS_URL)):
-        if r["date"] < TODAY or r["id"] in ids or r["source"] in sources or is_duplicate(r):
+        if (r["date"] < TODAY or r["id"] in ids
+                or (r.get("source") and source_key(r) in sources)
+                or is_duplicate(r, name_slots)):
             continue
         city = guess_city(r["title"], known_cities)
         if city:
@@ -153,8 +166,9 @@ def main():
         r["addedAt"] = TODAY
         races.append(r)
         ids.add(r["id"])
-        sources.add(r["source"])
-        name_dates.add((norm(r["title"]), r["date"]))
+        if r.get("source"):
+            sources.add(source_key(r))
+        name_slots.add((norm(r["title"]), slot(r)))
         added += 1
 
     races.sort(key=lambda r: (r["date"], r["title"]))

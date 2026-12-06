@@ -3,7 +3,7 @@
 [![Controllo sintassi Python](https://github.com/ceck08/racefinder/actions/workflows/python-syntax.yml/badge.svg)](https://github.com/ceck08/racefinder/actions/workflows/python-syntax.yml)
 [![Aggiornamento catalogo](https://github.com/ceck08/racefinder/actions/workflows/collect.yml/badge.svg)](https://github.com/ceck08/racefinder/actions/workflows/collect.yml)
 
-Anteprima privata del calendario per 10 km su strada e mezze maratone. Il sito statico include ricerca, filtri e preferiti salvati nel browser. Il catalogo contiene 362 schede in 29 Paesi, con date da novembre 2026 a dicembre 2027. Le gare sono ordinate per data e consultabili in gruppi di 24. Oltre all'elenco sono disponibili una vista calendario mensile, il filtro delle novità degli ultimi 30 giorni e l'esportazione di ogni gara nel calendario personale in formato iCalendar.
+Calendario pubblico per 10 km su strada e mezze maratone. Il sito statico include ricerca, filtri e preferiti salvati nel browser. L’elenco e la vista calendario mostrano soltanto le gare in programma da oggi in avanti. Le gare sono ordinate per data e consultabili in gruppi di 24. Oltre all'elenco sono disponibili una vista calendario mensile, il filtro delle novità degli ultimi 30 giorni e l'esportazione di ogni gara nel calendario personale in formato iCalendar.
 
 ## Sito pubblico
 
@@ -19,7 +19,9 @@ Un workflow GitHub Actions (`.github/workflows/collect.yml`) esegue `collector/c
 
 ### Siti ufficiali delle gare
 
-Ogni scheda mostra il link «Sito ufficiale» per iscriversi sul sito dell'organizzatore (campo `website`) e, quando disponibile, la «Pagina Facebook» della gara o dell'organizzatore (campo `facebook`). Per le gare AIMS il sito viene estratto automaticamente dal collector; per le altre fonti un'attività pianificata giornaliera su Kimi cerca sul web sito ufficiale e pagina Facebook (massimo 25 gare al giorno, con verifica delle fonti ed esclusione di aggregatori e portali terzi, fatta eccezione per endu.net quando è la pagina ufficiale di iscrizione), aggiorna `docs/races.json` e pubblica la modifica con un commit dedicato. Le gare senza riferimenti individuabili restano senza link anziché rimandare a portali generici.
+Ogni scheda mostra il link «Sito ufficiale» per iscriversi sul sito dell'organizzatore (campo `website`) e, quando disponibile, la «Pagina Facebook» della gara o dell'organizzatore (campo `facebook`). Il catalogo può conservare anche metadati `registration` verificati. La disponibilità può cambiare e fa fede l'organizzatore.
+
+Per le gare AIMS il sito viene estratto automaticamente dal collector; per le altre fonti un'attività pianificata giornaliera su Kimi cerca sul web sito ufficiale e pagina Facebook (massimo 25 gare al giorno, con verifica delle fonti ed esclusione di aggregatori e portali terzi, fatta eccezione per endu.net quando è la pagina ufficiale di iscrizione), aggiorna `docs/races.json` e pubblica la modifica con un commit dedicato. Le gare senza riferimenti individuabili restano senza link anziché rimandare a portali generici.
 
 ## Accesso e gestione (anteprima locale)
 

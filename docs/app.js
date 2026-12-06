@@ -30,7 +30,9 @@ const longMonth = new Intl.DateTimeFormat('it-IT', { ...dateOptions, month: 'lon
 const weekdayShort = ['lun', 'mar', 'mer', 'gio', 'ven', 'sab', 'dom'];
 const kmFormat = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 2 });
 const normalize = (value) => value.toLocaleLowerCase('it').normalize('NFD').replace(/\p{Diacritic}/gu, '').trim();
-const todayKey = new Date().toISOString().slice(0, 10);
+const today = new Date();
+const todayKey = [today.getFullYear(), today.getMonth() + 1, today.getDate()]
+  .map((part) => String(part).padStart(2, '0')).join('-');
 const newsSince = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
 
 function loadFavorites() {
@@ -99,7 +101,7 @@ function renderRace(race) {
   card.querySelector('h3').textContent = race.title;
   const site = card.querySelector('.site');
   const src = card.querySelector('.src');
-  const catalogSource = /aims-worldrunning\.org|\.pdf($|\?)/i.test(race.source);
+  const catalogSource = /aims-worldrunning\.org|fidal\.it|\.pdf($|\?)/i.test(race.source);
   site.href = race.website ?? race.source;
   site.firstChild.textContent = race.website || !catalogSource ? 'Sito ufficiale' : 'Fonte ufficiale';
   if (race.website && race.website !== race.source) {
@@ -314,7 +316,22 @@ syncFiltersPanel();
 try {
   const response = await fetch('races.json');
   if (!response.ok) throw new Error('Catalogo non disponibile');
-  races = (await response.json()).sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title, 'it'));
+  races = (await response.json())
+    .filter((race) => race.date >= todayKey)
+    .sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title, 'it'));
+  let migratedFavorites = false;
+  for (const race of races) {
+    for (const oldId of race.previousIds ?? []) {
+      if (!favorites.delete(oldId)) continue;
+      favorites.add(race.id);
+      migratedFavorites = true;
+    }
+  }
+  if (migratedFavorites) {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify([...favorites]));
+    } catch { /* The in-memory favorites still work for this visit. */ }
+  }
   const countries = [...new Set(races.map((race) => race.country))].sort((a, b) => a.localeCompare(b, 'it'));
   const months = new Set(races.map((race) => race.date.slice(0, 7)));
   for (const name of countries) country.add(new Option(name, name));

@@ -1,7 +1,8 @@
-const CACHE = 'racefinder-v3';
+const CACHE = 'racefinder-v4';
 const ASSETS = [
   './',
   'index.html',
+  'races.json',
   'styles.css',
   'app.js',
   'hero.png',
@@ -19,25 +20,31 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith('racefinder-') && key !== CACHE).map((key) => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });
 
 self.addEventListener('fetch', (event) => {
   const { request } = event;
-  if (request.method !== 'GET' || !request.url.startsWith(self.location.origin)) return;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== self.location.origin
+      || !url.href.startsWith(self.registration.scope)) return;
 
   // Pagine e catalogo: prima la rete (contenuti freschi), poi la copia in cache.
-  if (request.mode === 'navigate' || request.url.endsWith('races.json')) {
+  if (request.mode === 'navigate' || url.pathname.endsWith('/races.json')) {
     event.respondWith(
       fetch(request)
-        .then((response) => {
+        .then(async (response) => {
+          if (!response.ok) return (await caches.match(request)) ?? response;
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
+          try {
+            const cache = await caches.open(CACHE);
+            await cache.put(request, copy);
+          } catch { /* The network response is still usable. */ }
           return response;
         })
-        .catch(() => caches.match(request))
+        .catch(async () => (await caches.match(request)) ?? Response.error())
     );
     return;
   }
