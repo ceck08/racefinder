@@ -1,7 +1,7 @@
 {
   "name": "RaceFinder · Gare su strada in Europa",
   "short_name": "RaceFinder",
-  "description": "Trova una 10 km o una mezza maratona in Italia e in tutta Europa. Gratuito, senza registrazione.",
+  "description": "Trova gare su strada di tutte le distanze in Italia e in Europa. Gratuito, senza registrazione.",
   "lang": "it",
   "start_url": "./",
   "scope": "./",

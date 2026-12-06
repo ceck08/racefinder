@@ -3,7 +3,7 @@
 [![Controllo sintassi Python](https://github.com/ceck08/racefinder/actions/workflows/python-syntax.yml/badge.svg)](https://github.com/ceck08/racefinder/actions/workflows/python-syntax.yml)
 [![Aggiornamento catalogo](https://github.com/ceck08/racefinder/actions/workflows/collect.yml/badge.svg)](https://github.com/ceck08/racefinder/actions/workflows/collect.yml)
 
-Calendario pubblico per 10 km su strada e mezze maratone. Il sito statico include ricerca, filtri e preferiti salvati nel browser. La tabella e la vista calendario mostrano soltanto le gare in programma da oggi in avanti. La tabella usa una riga per gara, con le colonne Data, Gara, Distanza, Pagina ufficiale e Iscrizione. Le gare sono ordinate per data e consultabili in gruppi di 24. Oltre all'elenco sono disponibili una vista calendario mensile, il filtro delle novità degli ultimi 30 giorni e l'esportazione di ogni gara nel calendario personale in formato iCalendar.
+Calendario pubblico per corse su strada di tutte le distanze disponibili. Il sito statico include ricerca, filtri e preferiti salvati nel browser. La tabella e la vista calendario mostrano soltanto le gare in programma da oggi in avanti. La tabella usa una riga per gara, con le colonne Data, Gara, Distanza, Pagina ufficiale e Iscrizione. Le gare sono ordinate per data e consultabili in gruppi di 24. Oltre all'elenco sono disponibili una vista calendario mensile, il filtro delle novità degli ultimi 30 giorni e l'esportazione di ogni gara nel calendario personale in formato iCalendar.
 
 ## Sito pubblico
 
@@ -15,7 +15,9 @@ RaceFinder è una web app installabile: da iPhone «Aggiungi a Home» in Safari,
 
 ### Aggiornamento automatico
 
-Un workflow GitHub Actions (`.github/workflows/collect.yml`) esegue `collector/collect.py` ogni giorno alle 06:47 circa (ora italiana) e su richiesta manuale. Il collector rilegge il calendario AIMS, aggiunge le gare nuove marcandole con `addedAt`, ritira quelle disputate da oltre 7 giorni ed evita i doppioni anche quando il titolo differisce per sponsor o edizione. Se il catalogo non cambia, non viene creato nessun commit. Ogni push ripubblica il sito automaticamente.
+Il workflow [Aggiornamento catalogo](.github/workflows/collect.yml) verifica le fonti **ogni tre giorni UTC**, indipendentemente dal Mac o dal server di casa. Può essere avviato anche a mano. Rilegge il calendario nazionale FIDAL (fino a dodici mesi oltre il mese in corso) e il calendario europeo AIMS, aggiorna le edizioni riconoscibili, rimuove annullamenti federali espliciti e ritira le gare più vecchie di sette giorni. Una sorgente non disponibile non causa cancellazioni; in caso di indisponibilità di tutte le sorgenti il file non viene riscritto. Il workflow verifica anche che il JSON pubblicato corrisponda a quello aggiornato.
+
+Sono incluse tutte le distanze dichiarate dalle fonti consultate, non tutte le manifestazioni esistenti in Europa: molti appuntamenti locali e non competitivi si trovano solo presso i singoli organizzatori. Le gare non competitive si aggiungono soltanto dopo un riscontro sul percorso su strada, la data e la distanza. Se una distanza offre entrambe le formule, compare una sola volta e l’eventuale pulsante porta alla pagina ufficiale che permette di scegliere. **Regione** mostra solo valori verificati; per le località italiane si usa l’[archivio pubblico ANPR](https://github.com/italia/anpr/tree/master/src/archivi), con i codici regionali ISTAT. Per le gare estere la regione è mostrata quando è stata verificata separatamente.
 
 ### Siti ufficiali delle gare
 

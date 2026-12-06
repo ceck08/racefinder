@@ -1,7 +1,9 @@
 const select = (id) => document.getElementById(id);
 const query = select('query');
 const country = select('country');
+const region = select('region');
 const distance = select('distance');
+const competition = select('competition');
 const month = select('month');
 const saved = select('saved');
 const savedCount = select('saved-count');
@@ -22,14 +24,48 @@ const calNext = select('cal-next');
 const dayChip = select('day-chip');
 const batchSize = 24;
 const template = select('race-template');
-const filters = [query, country, distance, month];
+const filters = [query, country, region, distance, competition, month];
 const storageKey = 'racefinder-favorites';
 const dateOptions = { timeZone: 'UTC' };
 const dayMonth = new Intl.DateTimeFormat('it-IT', { ...dateOptions, day: 'numeric', month: 'long', year: 'numeric' });
 const shortMonth = new Intl.DateTimeFormat('it-IT', { ...dateOptions, month: 'short' });
 const longMonth = new Intl.DateTimeFormat('it-IT', { ...dateOptions, month: 'long', year: 'numeric' });
 const weekdayShort = ['lun', 'mar', 'mer', 'gio', 'ven', 'sab', 'dom'];
-const kmFormat = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 2 });
+const kmFormat = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 4 });
+const HALF_KM = 21.0975;
+const MARATHON_KM = 42.195;
+const legacyDistances = new Map([['10', 10], ['half', HALF_KM], ['marathon', MARATHON_KM]]);
+const competitionLabels = new Map([
+  ['competitive', 'Competitiva'],
+  ['non-competitive', 'Non competitiva'],
+]);
+
+
+function raceDistanceKm(race) {
+  const raw = race.distanceKm;
+  const number = typeof raw === 'number' ? raw
+    : typeof raw === 'string' && /^\d+(?:[.,]\d+)?$/.test(raw.trim())
+      ? Number(raw.trim().replace(',', '.'))
+      : NaN;
+  if (!Number.isFinite(number) || number <= 0) return legacyDistances.get(race.distance) ?? null;
+  // Accept the standard distances commonly published rounded to 1–3 decimals.
+  if (Math.abs(number - HALF_KM) < 0.006) return HALF_KM;
+  if (Math.abs(number - MARATHON_KM) < 0.006) return MARATHON_KM;
+  return number;
+}
+
+function distanceKind(km) {
+  return km === HALF_KM ? 'half' : km === MARATHON_KM ? 'marathon' : '';
+}
+
+function distanceLabel(km, fullName = false) {
+  if (km === null) return 'Non indicata';
+  const label = `${kmFormat.format(km)} km`;
+  if (!fullName) return label;
+  if (km === HALF_KM) return `Mezza maratona · ${label}`;
+  if (km === MARATHON_KM) return `Maratona · ${label}`;
+  return label;
+}
 const normalize = (value) => value.toLocaleLowerCase('it').normalize('NFD').replace(/\p{Diacritic}/gu, '').trim();
 const today = new Date();
 const todayKey = [today.getFullYear(), today.getMonth() + 1, today.getDate()]
@@ -95,6 +131,10 @@ function registrationState(race) {
     return { label: 'Iscrizioni chiuse' };
   }
   if (signup.status === 'sold-out') return { label: 'Posti esauriti' };
+  if (signup.status === 'on-site') return { label: 'Iscrizione sul posto' };
+  if (typeof signup.opens === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(signup.opens) && signup.opens > todayKey) {
+    return { label: 'Iscrizioni non ancora aperte' };
+  }
   if (signup.status !== 'open') return {};
   try {
     const url = new URL(signup.url);
@@ -107,15 +147,28 @@ function registrationState(race) {
 function renderRace(race) {
   const card = template.content.firstElementChild.cloneNode(true);
   const date = new Date(race.date);
-  card.classList.toggle('half', race.distance === 'half');
+  const km = raceDistanceKm(race);
+  const kind = distanceKind(km);
+  if (kind) card.classList.add(kind);
   const time = card.querySelector('time');
   time.dateTime = race.date;
   time.setAttribute('aria-label', dayMonth.format(date));
   time.querySelector('.date-main').textContent = `${date.getUTCDate()} ${shortMonth.format(date)}`;
   time.querySelector('.date-year').textContent = date.getUTCFullYear();
-  card.querySelector('.distance').textContent = `${kmFormat.format(race.distanceKm ?? (race.distance === '10' ? 10 : 21.1))} km`;
+  const distanceBadge = card.querySelector('.distance');
+  distanceBadge.textContent = distanceLabel(km);
+  if (kind) distanceBadge.setAttribute('aria-label', distanceLabel(km, true));
   card.querySelector('.location').textContent = [race.city, race.country].filter(Boolean).join(' · ');
   card.querySelector('h3').textContent = race.title;
+  if (race.competition === 'non-competitive' || race.competition === 'both') {
+    const badge = document.createElement('span');
+    badge.className = 'race-type';
+    badge.textContent = race.competition === 'both'
+      ? 'Competitiva e non competitiva'
+      : competitionLabels.get(race.competition);
+    card.querySelector('.row-actions').append(badge);
+  }
+
   const site = card.querySelector('.site');
   const src = card.querySelector('.src');
   const signup = registrationState(race);
@@ -183,13 +236,29 @@ function updateNewsCount() {
   newsCount.textContent = races.filter((race) => race.addedAt && race.addedAt >= newsSince).length;
 }
 
+const raceRegion = (race) => typeof race.region === 'string' ? race.region.trim() : '';
+
+function updateRegionOptions() {
+  const prior = region.value;
+  const labels = [...new Set(races
+    .filter((race) => !country.value || race.country === country.value)
+    .map(raceRegion)
+    .filter(Boolean))].sort((a, b) => a.localeCompare(b, 'it'));
+  region.replaceChildren(new Option('Tutte le regioni', ''),
+    ...labels.map((label) => new Option(label, label)));
+  region.value = labels.includes(prior) ? prior : '';
+  region.disabled = !labels.length;
+}
+
 function applyFilters() {
   const words = normalize(query.value).split(/\s+/).filter(Boolean);
   results = races.filter((race) => {
-    const text = normalize(`${race.title} ${race.city ?? ''} ${race.country}`);
+    const text = normalize(`${race.title} ${race.city ?? ''} ${raceRegion(race)} ${race.country}`);
     return words.every((word) => text.includes(word)) &&
       (!country.value || race.country === country.value) &&
-      (!distance.value || race.distance === distance.value) &&
+      (!region.value || raceRegion(race) === region.value) &&
+      (!distance.value || raceDistanceKm(race) === Number(distance.value)) &&
+      (!competition.value || race.competition === 'both' || race.competition === competition.value) &&
       (!month.value || race.date.startsWith(month.value)) &&
       (!dayFilter || race.date === dayFilter) &&
       (!favoritesOnly || favorites.has(race.id)) &&
@@ -312,7 +381,9 @@ function renderCalendar() {
     cell.append(num);
     for (const race of racesOfDay.slice(0, 3)) {
       const chip = document.createElement('span');
-      chip.className = `cal-chip${race.distance === 'half' ? ' half' : ''}`;
+      chip.className = 'cal-chip';
+      const kind = distanceKind(raceDistanceKm(race));
+      if (kind) chip.classList.add(kind);
       chip.textContent = race.city ?? race.title;
       cell.append(chip);
     }
@@ -367,15 +438,30 @@ try {
   }
   const countries = [...new Set(races.map((race) => race.country))].sort((a, b) => a.localeCompare(b, 'it'));
   const months = new Set(races.map((race) => race.date.slice(0, 7)));
+  const distances = [...new Set(races.map(raceDistanceKm).filter((km) => km !== null))]
+    .sort((a, b) => a - b);
   for (const name of countries) country.add(new Option(name, name));
+  updateRegionOptions();
+  for (const km of distances) distance.add(new Option(distanceLabel(km, true), String(km)));
+  const types = new Set(races.map((race) => race.competition));
+  for (const [type, label] of competitionLabels) {
+    if (types.has('both') || types.has(type)) competition.add(new Option(label, type));
+  }
+  competition.disabled = competition.options.length <= 1;
+
   for (const key of months) month.add(new Option(longMonth.format(new Date(`${key}-01`)), key));
 
   more.addEventListener('click', showMore);
   query.addEventListener('input', render);
-  for (const field of [country, distance, month]) field.addEventListener('change', render);
+  country.addEventListener('change', () => {
+    updateRegionOptions();
+    render();
+  });
+  for (const field of [region, distance, competition, month]) field.addEventListener('change', render);
   document.querySelector('.filters').addEventListener('submit', (event) => event.preventDefault());
   reset.addEventListener('click', () => {
     for (const field of filters) field.value = '';
+    updateRegionOptions();
     favoritesOnly = false;
     newsOnly = false;
     dayFilter = '';

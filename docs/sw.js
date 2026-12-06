@@ -1,10 +1,10 @@
-const CACHE = 'racefinder-v5';
+const CACHE = 'racefinder-v6';
 const ASSETS = [
   './',
   'index.html',
   'races.json',
-  'styles.css?v=table-1',
-  'app.js?v=table-1',
+  'styles.css?v=distances-1',
+  'app.js?v=distances-1',
   'hero.png',
   'manifest.webmanifest',
   'icon-192.png',

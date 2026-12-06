@@ -2,31 +2,129 @@ name: Aggiornamento catalogo
 
 on:
   schedule:
+    # Il controllo scatta ogni giorno; il gate usa giorni UTC trascorsi (non il giorno del mese).
     - cron: "47 5 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/collect.yml"
+      - "collector/**"
 
 permissions:
   contents: write
+  pages: write
+
+concurrency:
+  group: racefinder-catalog-main
+  cancel-in-progress: false
 
 jobs:
   collect:
+    if: github.repository == 'ceck08/racefinder' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CATALOG_URL: https://ceck08.github.io/racefinder/races.json
     steps:
+      - name: Controlla la cadenza
+        id: cadence
+        shell: bash
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          today=$(date -u +%F)
+          day=$(date -u -d "$today 00:00:00" +%s)
+          anchor=$(date -u -d '2026-12-06 00:00:00' +%s)
+          elapsed=$(((day - anchor) / 86400))
+          if [[ "$EVENT" != schedule ]] || (( elapsed >= 0 && elapsed % 3 == 0 )); then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Controllo abilitato: $today UTC ($EVENT)."
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Giornata fuori cadenza: $today UTC; non interrogo le fonti."
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.cadence.outputs.run == 'true'
+        with:
+          ref: main
+
       - uses: actions/setup-python@v5
+        if: steps.cadence.outputs.run == 'true'
         with:
           python-version: "3.12"
-      - run: pip install beautifulsoup4
-      - name: Aggiorna races.json
-        run: python collector/collect.py
-      - name: Pubblica le modifiche
+
+      - name: Installa le dipendenze
+        if: steps.cadence.outputs.run == 'true'
+        run: python -m pip install beautifulsoup4
+
+      - name: Verifica il collector
+        if: steps.cadence.outputs.run == 'true'
+        run: python -m unittest discover -s collector
+
+      - name: Aggiorna e valida races.json
+        if: steps.cadence.outputs.run == 'true'
         run: |
-          git config user.name "RaceFinder Collector"
-          git config user.email "collector@racefinder.local"
-          git add docs/races.json
+          python collector/collect.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          path = Path("docs/races.json")
+          rows = json.loads(path.read_text(encoding="utf-8"))
+          if not isinstance(rows, list) or not rows:
+              raise SystemExit("Catalogo vuoto o non valido: pubblicazione annullata.")
+          ids = [row["id"] for row in rows]
+          if len(ids) != len(set(ids)) or any(not identity for identity in ids):
+              raise SystemExit("Identificativi del catalogo vuoti o duplicati.")
+          print(f"Catalogo validato: {len(rows)} schede.")
+          PY
+
+      - name: Salva eventuali modifiche su main
+        id: commit
+        if: steps.cadence.outputs.run == 'true'
+        run: |
+          git add -- docs/races.json
           if git diff --cached --quiet; then
-            echo "Nessuna modifica al catalogo"
+            echo "Nessuna modifica al catalogo."
           else
-            git commit -m "Catalogo aggiornato il $(date -u +%Y-%m-%d)"
-            git push
+            git -c user.name="RaceFinder Collector" -c user.email="collector@racefinder.local" \
+              commit -m "Catalogo aggiornato il $(date -u +%Y-%m-%d)"
+            git push origin HEAD:refs/heads/main
           fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Avvia e verifica la pubblicazione su GitHub Pages
+        if: steps.cadence.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CATALOG_COMMIT: ${{ steps.commit.outputs.sha }}
+        run: |
+          published=$(mktemp)
+          trap 'rm -f -- "$published"' EXIT
+          verify() {
+            local stamp
+            stamp=$(date -u +%s)
+            curl --fail --silent --show-error --location --max-time 20 \
+              -H 'Cache-Control: no-cache' "$CATALOG_URL?check=$CATALOG_COMMIT-$stamp" \
+              --output "$published" && cmp --silent docs/races.json "$published"
+          }
+          if verify; then
+            echo "Catalogo già disponibile e verificato sul sito."
+            exit 0
+          fi
+
+          # Un push con GITHUB_TOKEN non attiva la build Pages da branch.
+          # L'API Pages permette di accodarla esplicitamente con pages:write.
+          gh api --method POST -H 'Accept: application/vnd.github+json' \
+            -H 'X-GitHub-Api-Version: 2022-11-28' \
+            "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'
+          for attempt in {1..20}; do
+            sleep 15
+            if verify; then
+              echo "GitHub Pages verificato: catalogo del commit $CATALOG_COMMIT."
+              exit 0
+            fi
+          done
+          echo "::error::Il catalogo è nel repository ma GitHub Pages non lo ha ancora servito. Controllare la build Pages."
+          exit 1
