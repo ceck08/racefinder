@@ -10,6 +10,7 @@ const newsCount = select('news-count');
 const reset = select('reset');
 const count = select('count');
 const grid = select('races');
+const tableWrap = select('race-table-wrap');
 const more = select('more');
 const viewList = select('view-list');
 const viewCal = select('view-cal');
@@ -58,7 +59,7 @@ function updateFavorite(button, race) {
   const active = favorites.has(race.id);
   button.setAttribute('aria-pressed', String(active));
   button.setAttribute('aria-label', `${active ? 'Rimuovi dai' : 'Aggiungi ai'} preferiti · ${race.title}`);
-  button.firstElementChild.textContent = active ? '♥' : '♡';
+  button.title = active ? 'Rimuovi dai preferiti' : 'Aggiungi ai preferiti';
 }
 
 function downloadIcs(race) {
@@ -87,6 +88,22 @@ function downloadIcs(race) {
   setTimeout(() => URL.revokeObjectURL(link.href), 4000);
 }
 
+function registrationState(race) {
+  const signup = race.registration;
+  if (!signup) return {};
+  if (signup.status === 'closed' || (signup.closes && signup.closes < todayKey)) {
+    return { label: 'Iscrizioni chiuse' };
+  }
+  if (signup.status === 'sold-out') return { label: 'Posti esauriti' };
+  if (signup.status !== 'open') return {};
+  try {
+    const url = new URL(signup.url);
+    return url.protocol === 'https:' || url.protocol === 'http:' ? { url: url.href } : {};
+  } catch {
+    return {};
+  }
+}
+
 function renderRace(race) {
   const card = template.content.firstElementChild.cloneNode(true);
   const date = new Date(race.date);
@@ -94,24 +111,37 @@ function renderRace(race) {
   const time = card.querySelector('time');
   time.dateTime = race.date;
   time.setAttribute('aria-label', dayMonth.format(date));
-  time.firstElementChild.textContent = date.getUTCDate();
-  time.lastElementChild.textContent = shortMonth.format(date);
+  time.querySelector('.date-main').textContent = `${date.getUTCDate()} ${shortMonth.format(date)}`;
+  time.querySelector('.date-year').textContent = date.getUTCFullYear();
   card.querySelector('.distance').textContent = `${kmFormat.format(race.distanceKm ?? (race.distance === '10' ? 10 : 21.1))} km`;
   card.querySelector('.location').textContent = [race.city, race.country].filter(Boolean).join(' · ');
   card.querySelector('h3').textContent = race.title;
   const site = card.querySelector('.site');
   const src = card.querySelector('.src');
+  const signup = registrationState(race);
+  if (signup.url) {
+    const link = card.querySelector('.registration');
+    link.href = signup.url;
+    link.hidden = false;
+    card.querySelector('.registration-status').hidden = true;
+  } else if (signup.label) {
+    const status = card.querySelector('.registration-status');
+    status.textContent = signup.label;
+    status.hidden = false;
+  }
   const catalogSource = /aims-worldrunning\.org|fidal\.it|\.pdf($|\?)/i.test(race.source);
   site.href = race.website ?? race.source;
   site.firstChild.textContent = race.website || !catalogSource ? 'Sito ufficiale' : 'Fonte ufficiale';
   if (race.website && race.website !== race.source) {
     src.href = race.source;
+    src.hidden = false;
   } else {
     src.hidden = true;
   }
   const fb = card.querySelector('.fb');
   if (race.facebook) {
     fb.href = race.facebook;
+    fb.hidden = false;
   } else {
     fb.hidden = true;
   }
@@ -119,7 +149,7 @@ function renderRace(race) {
     const badge = document.createElement('span');
     badge.className = 'new-badge';
     badge.textContent = 'Novità';
-    card.querySelector('.race-top').append(badge);
+    card.querySelector('.row-actions').append(badge);
   }
   const ics = card.querySelector('.ics');
   ics.setAttribute('aria-label', `Aggiungi al calendario · ${race.title}`);
@@ -183,7 +213,7 @@ function render() {
     dayChip.hidden = true;
   }
   calView.hidden = view !== 'cal';
-  grid.hidden = view !== 'list';
+  tableWrap.hidden = view !== 'list';
   more.hidden = true;
   if (view === 'cal') {
     count.textContent = `${results.length} ${results.length === 1 ? 'gara' : 'gare'} nel calendario`;
@@ -194,12 +224,15 @@ function render() {
   visible = 0;
   showMore();
   if (!results.length) {
-    const empty = document.createElement('p');
-    empty.className = 'empty';
+    const row = document.createElement('tr');
+    const empty = document.createElement('td');
+    empty.colSpan = 5;
+    empty.className = 'table-empty';
     empty.textContent = favoritesOnly
       ? 'Nessuna gara preferita corrisponde alla selezione.'
       : 'Nessuna gara corrisponde alla ricerca. Prova a cambiare i filtri.';
-    grid.append(empty);
+    row.append(empty);
+    grid.append(row);
   }
 }
 

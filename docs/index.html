@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="RaceFinder: calendario gratuito di gare su strada da 10 km e mezze maratone in Italia e in Europa, aggiornato ogni giorno. Cerca per città, Paese, data e distanza.">
+  <meta name="description" content="RaceFinder: calendario gratuito di gare su strada da 10 km e mezze maratone in Italia e in Europa, con fonti federali e degli organizzatori. Cerca per città, Paese, data e distanza.">
   <meta name="theme-color" content="#101e28">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
@@ -13,8 +13,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" type="module"></script>
+  <link rel="stylesheet" href="styles.css?v=table-1">
+  <script src="app.js?v=table-1" type="module"></script>
 </head>
 <body>
   <header class="top">
@@ -39,7 +39,7 @@
     <section class="wrap catalogue" id="gare" aria-labelledby="section-title">
       <div class="section-head">
         <div><p class="eyebrow">Trova la tua partenza</p><h2 id="section-title">Prossime gare</h2></div>
-        <p class="edition">Catalogo aggiornato ogni giorno<br>Calendari federali e organizzatori</p>
+        <p class="edition">Catalogo dalle fonti ufficiali<br>Calendari federali e organizzatori</p>
       </div>
       <button id="filters-toggle" class="filters-toggle" type="button" aria-expanded="true" aria-controls="filters-panel">Filtri e ricerca</button>
       <form class="filters" id="filters-panel" role="search" aria-label="Filtra gare">
@@ -53,7 +53,7 @@
         <div class="view-actions">
           <button id="day-chip" class="chip" type="button" hidden><span></span><span aria-hidden="true">✕</span><span class="sr-only">Rimuovi filtro giorno</span></button>
           <div class="view-toggle" role="group" aria-label="Vista risultati">
-            <button id="view-list" type="button" aria-pressed="true">Elenco</button>
+            <button id="view-list" type="button" aria-pressed="true">Tabella</button>
             <button id="view-cal" type="button" aria-pressed="false">Calendario</button>
           </div>
           <button id="reset" class="clear" type="button" hidden>Azzera filtri</button>
@@ -66,25 +66,46 @@
           <button id="cal-next" type="button" aria-label="Mese successivo">›</button>
         </div>
         <div id="cal-grid" class="cal-grid"></div>
-        <p class="cal-hint">Seleziona un giorno per vedere le gare nell’elenco.</p>
+        <p class="cal-hint">Seleziona un giorno per vedere le gare nella tabella.</p>
       </div>
-      <div id="races" class="grid"></div>
+      <div class="race-table-wrap" id="race-table-wrap">
+        <table class="race-table" aria-label="Prossime gare">
+          <colgroup><col class="table-date"><col class="table-race"><col class="table-distance"><col class="table-site"><col class="table-registration"></colgroup>
+          <thead><tr><th scope="col">Data</th><th scope="col">Gara</th><th scope="col">Distanza</th><th scope="col">Pagina ufficiale</th><th scope="col">Iscrizione</th></tr></thead>
+          <tbody id="races"></tbody>
+        </table>
+      </div>
       <div class="more"><button id="more" type="button" hidden>Mostra altre gare</button></div>
       <noscript>Attiva JavaScript per cercare e filtrare le gare.</noscript>
     </section>
   </main>
   <footer><div class="wrap"><strong>RaceFinder</strong><span>Consulta sempre l’organizzatore prima di iscriverti.</span></div></footer>
   <template id="race-template">
-    <article class="race">
-      <div class="race-top">
-        <time class="date"><strong></strong><span></span></time>
-        <span class="distance"></span>
-        <button class="favorite" type="button" aria-pressed="false"><span aria-hidden="true">♡</span></button>
-      </div>
-      <p class="location"></p>
-      <h3></h3>
-      <div class="race-bottom"><span class="links"><a class="site" target="_blank" rel="noopener noreferrer">Sito ufficiale<span class="sr-only"> (nuova scheda)</span></a><a class="src" target="_blank" rel="noopener noreferrer">Fonte<span class="sr-only"> (nuova scheda)</span></a><a class="fb" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only"> (nuova scheda)</span></a></span><button class="ics" type="button">+ Calendario</button></div>
-    </article>
+    <tr class="race-row">
+      <td><time><strong class="date-main"></strong><span class="date-year"></span></time></td>
+      <th scope="row">
+        <h3 class="race-name"></h3>
+        <p class="location"></p>
+        <div class="row-actions">
+          <button class="favorite" type="button" aria-pressed="false" title="Preferiti">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2 4.1 12.3C.4 8.6 5.6 3.4 9.3 7l2.7 2.7L14.7 7c3.7-3.6 8.9 1.6 5.2 5.3L12 20.2Z"/></svg>
+          </button>
+          <button class="ics" type="button" title="Aggiungi al calendario">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 3.5v5M16 3.5v5M4 10h16"/></svg>
+          </button>
+        </div>
+      </th>
+      <td><span class="distance"></span></td>
+      <td><div class="official-links">
+        <a class="site" target="_blank" rel="noopener noreferrer">Sito ufficiale<span class="sr-only"> (nuova scheda)</span></a>
+        <a class="src" target="_blank" rel="noopener noreferrer" hidden>Fonte<span class="sr-only"> (nuova scheda)</span></a>
+        <a class="fb" target="_blank" rel="noopener noreferrer" hidden>Facebook<span class="sr-only"> (nuova scheda)</span></a>
+      </div></td>
+      <td>
+        <a class="registration" target="_blank" rel="noopener noreferrer" hidden>Iscriviti<span class="sr-only"> (nuova scheda)</span></a>
+        <span class="registration-status">Link non verificato</span>
+      </td>
+    </tr>
   </template>
 </body>
 </html>

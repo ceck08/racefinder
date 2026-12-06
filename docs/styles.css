@@ -179,7 +179,45 @@ footer { padding-bottom:calc(24px + env(safe-area-inset-bottom)) }
   .ics { padding:8px 12px }
 }
 
-/* Link sito ufficiale e fonte */
-.race-bottom .links { display:flex; align-items:baseline; gap:12px; min-width:0 }
-.race-bottom .site { font-weight:800 }
-.race-bottom .src { color:var(--muted); font-size:.82rem; font-weight:600 }
+/* Vista tabella */
+.race-table-wrap { background:white; border:1px solid #d5dfd9; border-radius:13px; overflow-x:auto; box-shadow:0 6px 21px #14212b09 }
+.race-table { border-collapse:collapse; table-layout:fixed; width:100%; min-width:312px; text-align:left }
+.table-date { width:12% }.table-race { width:37% }.table-distance { width:14% }.table-site { width:18% }.table-registration { width:19% }
+.race-table thead th { font-size:.72rem; color:#384b54; background:#eef2ef; font-weight:850; letter-spacing:.07em; text-transform:uppercase }
+.race-table th,.race-table td { padding:10px 13px; border-bottom:1px solid #e4e9e5; overflow-wrap:anywhere }
+.race-table tbody tr:last-child > * { border-bottom:0 }
+.race-table tbody tr:nth-child(even) { background:#fbfcfb }
+.race-table tbody th { font-weight:400 }
+.race-table time { display:block }
+.date-main { display:block; font-size:1.04rem; line-height:1.12; white-space:nowrap; font-weight:850 }
+.date-year { color:var(--muted); font-size:.77rem }
+.race-table .race-name { margin:0; font-size:1rem; line-height:1.2; letter-spacing:normal; font-weight:850 }
+.race-table .location { margin:3px 0; font-size:.77rem; line-height:1.25 }
+.race-table .distance { display:inline-block; white-space:nowrap; font-size:.81rem }
+.race-row.half .distance { color:#275847; background:#e2f1e9 }
+.row-actions { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-top:3px }
+.row-actions button { min-width:33px; min-height:32px; border-radius:7px; padding:0; margin:0; display:inline-grid; place-items:center }
+.row-actions button svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round }
+.row-actions button[aria-pressed="true"] svg { fill:#ff966d }
+.row-actions .new-badge { font-size:.62rem; padding:2px 6px }
+.official-links { display:grid; justify-items:start; gap:3px }
+.official-links a { font-size:.85rem; font-weight:750; text-underline-offset:2px; line-height:1.17 }
+.official-links .src,.official-links .fb { color:var(--muted); font-size:.74rem; font-weight:620 }
+.race-table .registration { background:#ff895f; color:#28180f; border-radius:7px; padding:5px 13px; min-height:36px; display:inline-flex; align-items:center; justify-content:center; text-decoration:none; font-size:.87rem; font-weight:860 }
+.race-table .registration:hover { background:#ffab8f; text-decoration:underline }
+.race-table .registration-status { color:#546068; font-size:.78rem; font-weight:740; line-height:1.24; display:inline-block }
+.race-table .table-empty { color:var(--muted); padding:22px; text-align:center }
+@media(max-width:600px) {
+  .table-date { width:15% }.table-race { width:31% }.table-distance { width:14% }.table-site { width:18% }.table-registration { width:22% }
+  .race-table th,.race-table td { padding:8px 4px }
+  .race-table th:first-child,.race-table td:first-child { padding-left:6px }
+  .race-table thead th { font-size:.57rem; line-height:1.14; letter-spacing:0 }
+  .date-main { font-size:.78rem }.date-year { font-size:.64rem }
+  .race-table .race-name { font-size:.75rem }.race-table .location { font-size:.65rem }
+  .race-table .distance { font-size:.65rem; background:none!important; padding:0; white-space:normal; line-height:1.1 }
+  .official-links a,.race-table .registration-status { font-size:.67rem }
+  .official-links .src,.official-links .fb { font-size:.62rem }
+  .race-table .registration { font-size:.69rem; min-height:34px; padding:4px 6px }
+  .row-actions button { min-width:28px; min-height:30px }
+  .row-actions .new-badge { display:none }
+}
