@@ -1454,7 +1454,8 @@
   "id": "aims-bank-of-cyprus-nicosia-marathon-2027-01-24-marathon",
   "distance": "marathon",
   "city": "Nicosia",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.nicosiamarathon.com"
  },
  {
   "id": "fidal-half-marathon-citta-di-montecatini-terme-2027-01-24-half",
@@ -1700,7 +1701,8 @@
   "id": "aims-funchal-marathon-2027-01-31-marathon",
   "distance": "marathon",
   "city": "Funchal",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.madeiramarathon.com"
  },
  {
   "id": "verified-gennaiola-2027-01-31-10",
@@ -1737,7 +1739,8 @@
   "distanceKm": 42.195,
   "id": "aims-johannesbad-thermen-marathon-2027-01-31-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.thermen-marathon.de"
  },
  {
   "id": "fidal-la-mezza-di-garda-2027-01-31-half",
@@ -2135,7 +2138,7 @@
   "country": "Italia",
   "date": "2027-02-14",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/VII%5E-Arona-10K/COD16726",
   "distanceKm": 10.0,
   "website": "https://www.podisticaarona.it",
   "facebook": "https://www.facebook.com/podisticaarona",
@@ -2144,7 +2147,8 @@
    "fidal-cod16726-10"
   ],
   "sourceId": "COD16726",
-  "province": "NO"
+  "province": "NO",
+  "provider": "fidal"
  },
  {
   "id": "fidal-corime-barletta-half-marathon-2027-02-14-half",
@@ -2268,7 +2272,8 @@
   "distanceKm": 42.195,
   "id": "aims-split-marathon-2027-02-14-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.splitmarathon.com"
  },
  {
   "id": "fidal-cod16810-10",
@@ -2584,7 +2589,8 @@
   "id": "aims-tel-aviv-bank-leumi-marathon-2027-02-26-marathon",
   "distance": "marathon",
   "city": "Tel Aviv",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.tlvmarathon.co.il"
  },
  {
   "id": "aims-tui-cyprus-marathon-2027-02-27-half",
@@ -2664,7 +2670,8 @@
   "distanceKm": 42.195,
   "id": "aims-malta-marathon-2027-02-28-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.maltamarathon.com"
  },
  {
   "id": "malta-malta-marathon-2027-02-28-half",
@@ -2859,7 +2866,7 @@
   "date": "2027-03-07",
   "distance": "10",
   "source": "https://lmhm.it/it/10-k/",
-  "distanceKm": 10,
+  "distanceKm": 10.0,
   "addedAt": "2026-12-06",
   "website": "https://lmhm.it/it/10-k/",
   "region": "Piemonte",
@@ -3209,14 +3216,15 @@
   "country": "Italia",
   "date": "2027-03-14",
   "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
+  "source": "https://www.fidal.it/calendario/III%5E-Mezza-Maratona-d-Italia-Memorial-Enzo-Ferrari/COD16078",
   "distanceKm": 21.0975,
   "previousIds": [
    "fidal-cod16078-half"
   ],
   "sourceId": "COD16078",
   "province": "MO",
-  "region": "Emilia-Romagna"
+  "region": "Emilia-Romagna",
+  "provider": "fidal"
  },
  {
   "id": "fidal-mezza-maratona-21k-tra-storia-e-natura-2027-03-21-half",
@@ -3314,7 +3322,8 @@
   "distanceKm": 42.195,
   "id": "aims-zurich-marato-de-barcelona-2027-03-14-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.zurichmaratobarcelona.es"
  },
  {
   "id": "aims-jerusalem-marathon-half-10k-2027-03-19-10",
@@ -3347,7 +3356,8 @@
   "distanceKm": 42.195,
   "id": "aims-jerusalem-marathon-half-10k-2027-03-19-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.jerusalem-marathon.com"
  },
  {
   "id": "malta-lisa-maria-dingli-10k-2027-03-19-10",
@@ -3557,7 +3567,8 @@
   "distanceKm": 42.195,
   "id": "aims-malta-s-la-valette-marathon-2027-03-21-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.lavalettemarathon.com"
  },
  {
   "id": "verified-marathon-vinci-10k-2027-03-21-10",
@@ -3722,14 +3733,15 @@
   "country": "Italia",
   "date": "2027-04-04",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/I%5E-La-Corsa-delle-Cento-Torri/COD16724",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16724-10"
   ],
   "sourceId": "COD16724",
-  "province": "TO"
+  "province": "TO",
+  "provider": "fidal"
  },
  {
   "id": "berlin-half-2027",
@@ -3907,14 +3919,15 @@
   "country": "Italia",
   "date": "2027-04-04",
   "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
+  "source": "https://www.fidal.it/calendario/V%5E-ScoglittiRace-V-Half-Marathon-Trofeo-Pescamare/COD15968",
   "distanceKm": 21.0975,
   "region": "Sicilia",
   "previousIds": [
    "fidal-cod15968-half"
   ],
   "sourceId": "COD15968",
-  "province": "RG"
+  "province": "RG",
+  "provider": "fidal"
  },
  {
   "id": "fidal-cod16640-10",
@@ -4068,7 +4081,7 @@
   "date": "2027-04-11",
   "distance": "10",
   "source": "https://mezza2laghi.it/it/10km/",
-  "distanceKm": 10,
+  "distanceKm": 10.0,
   "addedAt": "2026-12-06",
   "website": "https://mezza2laghi.it/it/10km/",
   "region": "Piemonte",
@@ -5408,14 +5421,15 @@
   "country": "Italia",
   "date": "2027-05-02",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/IV%5E-10k-degli-Assi/COD16658",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16658-10"
   ],
   "sourceId": "COD16658",
-  "province": "NO"
+  "province": "NO",
+  "provider": "fidal"
  },
  {
   "id": "piemonte-5a-corri-san-mauro-2027-05-02-10",
@@ -5827,14 +5841,15 @@
   "country": "Italia",
   "date": "2027-05-09",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/XXII%5E-Tuttadritta/COD16807",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16807-10"
   ],
   "sourceId": "COD16807",
-  "province": "TO"
+  "province": "TO",
+  "provider": "fidal"
  },
  {
   "id": "piemonte-30a-corricollegno-agonistica-e-non-2027-05-09-10",
@@ -6318,14 +6333,15 @@
   "country": "Italia",
   "date": "2027-05-16",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/V%5E-Trofeo-AVIS/COD16656",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16656-10"
   ],
   "sourceId": "COD16656",
-  "province": "AT"
+  "province": "AT",
+  "provider": "fidal"
  },
  {
   "id": "fidal-maratonina-del-mare-pescara-half-marathon-2027-05-16-half",
@@ -6509,14 +6525,15 @@
   "country": "Italia",
   "date": "2027-05-23",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/II%5E-Ten-Fox/COD16806",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16806-10"
   ],
   "sourceId": "COD16806",
-  "province": "TO"
+  "province": "TO",
+  "provider": "fidal"
  },
  {
   "id": "event-great-manchester-run-2027-05-23-10",
@@ -7046,14 +7063,15 @@
   "country": "Italia",
   "date": "2027-06-06",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/XXXIV%5E-Stracirie-/COD16827",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16827-10"
   ],
   "sourceId": "COD16827",
-  "province": "TO"
+  "province": "TO",
+  "provider": "fidal"
  },
  {
   "id": "aims-analog-devices-cork-city-marathon-half-marathon-and-10k-2027-06-06-10",
@@ -7214,14 +7232,15 @@
   "country": "Italia",
   "date": "2027-06-13",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/III%5E-La-10-Km-di-Marengo/COD16571",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16571-10"
   ],
   "sourceId": "COD16571",
-  "province": "AL"
+  "province": "AL",
+  "provider": "fidal"
  },
  {
   "id": "fidal-cod16569-5",
@@ -7980,14 +7999,15 @@
   "country": "Italia",
   "date": "2027-09-10",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/IV%5E-Riedizione-Ghemme-di-Notte-/COD16657",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16657-10"
   ],
   "sourceId": "COD16657",
-  "province": "NO"
+  "province": "NO",
+  "provider": "fidal"
  },
  {
   "id": "aims-swedbank-tallinn-marathon-relay-marathon-half-10k-5k-2027-09-10-10",
@@ -8473,14 +8493,15 @@
   "country": "Italia",
   "date": "2027-09-19",
   "distance": "half",
-  "source": "https://www.fidal.it/upload/files/Organizzazione/2027/Maratone%20e%20mezze%20maratone/Calendario%20Maratone%20e%20Mezze%20Maratone%202027%20agg.%2029%20settembre.pdf",
+  "source": "https://www.fidal.it/calendario/XIX%5E-M6C-21KM/COD15996",
   "distanceKm": 21.0975,
   "region": "Veneto",
   "previousIds": [
    "fidal-cod15996-half"
   ],
   "sourceId": "COD15996",
-  "province": "VI"
+  "province": "VI",
+  "provider": "fidal"
  },
  {
   "id": "verified-marathon-franco-suisse-12-km-2027-09-19-12",
@@ -8683,14 +8704,15 @@
   "country": "Italia",
   "date": "2027-09-26",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/XXXVIII%5E-Gran-Premio-Parco-Commerciale-Le-Fornaci/COD16709",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16709-10"
   ],
   "sourceId": "COD16709",
-  "province": "TO"
+  "province": "TO",
+  "provider": "fidal"
  },
  {
   "title": "49th Warsaw Marathon",
@@ -9351,14 +9373,15 @@
   "country": "Italia",
   "date": "2027-10-10",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/XXIV%5E-Strafossano-Agonistica/COD16722",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16722-10"
   ],
   "sourceId": "COD16722",
-  "province": "CN"
+  "province": "CN",
+  "provider": "fidal"
  },
  {
   "id": "aims-3-country-sparkasse-marathon-2027-10-10-half",
@@ -10661,14 +10684,15 @@
   "country": "Italia",
   "date": "2027-11-01",
   "distance": "10",
-  "source": "https://www.fidal.it/upload/Piemonte/Calendari%20Regionali/2026%2010%2023%20Torino%20LENZUOLONE%202027%20ordine%20data.pdf",
+  "source": "https://www.fidal.it/calendario/XX%5E-Applerun/COD16542",
   "distanceKm": 10.0,
   "region": "Piemonte",
   "previousIds": [
    "fidal-cod16542-10"
   ],
   "sourceId": "COD16542",
-  "province": "TO"
+  "province": "TO",
+  "provider": "fidal"
  },
  {
   "id": "fidal-cod16503-10",
