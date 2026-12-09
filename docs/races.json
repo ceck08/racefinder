@@ -1,27 +1,5 @@
 [
  {
-  "id": "aims-discoveries-half-marathon-2026-11-29-half",
-  "title": "Discoveries Half Marathon",
-  "city": "Lisbona",
-  "country": "Portogallo",
-  "date": "2026-11-29",
-  "distance": "half",
-  "source": "https://www.aims-worldrunning.org/races/925.html",
-  "website": "https://www.xistarca.pt",
-  "facebook": "https://www.facebook.com/Xistarca1986"
- },
- {
-  "id": "aims-serge-vigot-la-rochelle-international-marathon-2026-11-29-half",
-  "title": "Serge Vigot La Rochelle International Marathon",
-  "city": "La Rochelle",
-  "country": "Francia",
-  "date": "2026-11-29",
-  "distance": "half",
-  "source": "https://www.aims-worldrunning.org/races/901.html",
-  "website": "https://www.marathondelarochelle.com",
-  "facebook": "https://www.facebook.com/marathonLR"
- },
- {
   "id": "fidal-cod14712-10",
   "title": "IX^ Trofeo Spazio Conad Vialarga",
   "city": "Bologna",
@@ -4032,7 +4010,8 @@
   "id": "aims-adac-marathon-hannover-2027-04-11-marathon",
   "distance": "marathon",
   "city": "Hannover",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.marathon-hannover.de"
  },
  {
   "id": "fidal-agropoli-paestum-half-marathon-2027-04-11-half",
@@ -4100,7 +4079,8 @@
   "distanceKm": 42.195,
   "id": "aims-enschede-marathon-2027-04-11-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.enschedemarathon.nl"
  },
  {
   "id": "verified-ethias-15-km-de-liege-metropole-2027-04-11-15",
@@ -4339,7 +4319,8 @@
   "distanceKm": 42.195,
   "id": "aims-ochsner-sport-zurich-marathon-2027-04-11-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.zuerichmarathon.ch"
  },
  {
   "id": "aims-patras-half-marathon-2027-04-11-half",
@@ -4460,7 +4441,8 @@
   "id": "aims-wizz-air-cluj-napoca-marathon-2027-04-11-marathon",
   "distance": "marathon",
   "city": "Cluj-Napoca",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.maraton-cluj.ro/en"
  },
  {
   "id": "fidal-cod16501-10",
@@ -4542,7 +4524,8 @@
   "id": "aims-csob-bratislava-marathon-2027-04-11-marathon",
   "distance": "marathon",
   "city": "Bratislava",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.bratislavamarathon.com"
  },
  {
   "id": "event-belgrade-half-marathon-2027-04-17-half",
@@ -4578,7 +4561,8 @@
   "distanceKm": 42.195,
   "id": "aims-cracovia-marathon-2027-04-18-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.cracoviamaraton.pl"
  },
  {
   "id": "verified-eset-dkrace-10-km-2027-04-18-10",
@@ -4830,7 +4814,8 @@
   "distanceKm": 42.195,
   "id": "aims-tui-rhodes-marathon-2027-04-18-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.rhodesmarathon.gr"
  },
  {
   "id": "aims-turkiye-is-bankas-istanbul-half-marathon-2027-04-25-half",
@@ -4894,7 +4879,8 @@
   "id": "aims-vienna-city-marathon-2027-04-18-marathon",
   "distance": "marathon",
   "city": "Vienna",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.vienna-marathon.com"
  },
  {
   "id": "fidal-cod16148-marathon",
@@ -8105,6 +8091,17 @@
   "region": "Emilia-Romagna"
  },
  {
+  "title": "Halfmarathon Altötting",
+  "country": "Germania",
+  "date": "2027-09-12",
+  "source": "https://www.aims-worldrunning.org/races/10219.html",
+  "provider": "aims",
+  "distanceKm": 21.0975,
+  "id": "aims-halfmarathon-altotting-2027-09-12-half",
+  "distance": "half",
+  "addedAt": "2026-12-09"
+ },
+ {
   "id": "fidal-cod16366-10",
   "title": "III^ Run for Beauty",
   "city": "Crema",
@@ -11201,6 +11198,17 @@
   "provider": "fidal",
   "addedAt": "2026-12-06",
   "region": "Sicilia"
+ },
+ {
+  "title": "10th “Olympic Day” Marathon Thessaloniki Greece",
+  "country": "Grecia",
+  "date": "2027-11-21",
+  "source": "https://www.aims-worldrunning.org/races/10406.html",
+  "provider": "aims",
+  "distanceKm": 21.0975,
+  "id": "aims-10th-olympic-day-marathon-thessaloniki-greece-2027-11-21-half",
+  "distance": "half",
+  "addedAt": "2026-12-09"
  },
  {
   "id": "fidal-21k-san-francesco-marathon-2027-11-21-half",
