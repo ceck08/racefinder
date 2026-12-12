@@ -4655,21 +4655,6 @@
   "region": "Sicilia"
  },
  {
-  "id": "fidal-cod16651-10",
-  "title": "I^ Correre Donna",
-  "city": "Foggia",
-  "province": "FG",
-  "country": "Italia",
-  "date": "2027-04-18",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.fidal.it/calendario/I%5E-Correre-Donna/COD16651",
-  "sourceId": "COD16651",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Puglia"
- },
- {
   "id": "fidal-kormed-21100-varese-half-marathon-2027-04-18-half",
   "title": "Kormed 21100 Varese Half Marathon",
   "city": "Varese",
@@ -4977,7 +4962,8 @@
   "id": "aims-fjordkraft-bergen-city-marathon-2027-04-24-marathon",
   "distance": "marathon",
   "city": "Bergen",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.bergencitymarathon.no"
  },
  {
   "id": "aims-pko-gdynia-half-marathon-2027-04-24-half",
@@ -5092,7 +5078,8 @@
   "distanceKm": 42.195,
   "id": "aims-haspa-marathon-hamburg-2027-04-25-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.haspa-marathon-hamburg.de"
  },
  {
   "id": "aims-il-girja-t-g-awdex-2027-04-25-half",
@@ -5143,7 +5130,8 @@
   "id": "aims-kaunas-marathon-2027-04-25-marathon",
   "distance": "marathon",
   "city": "Kaunas",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.kaunasmarathon.lt"
  },
  {
   "id": "fidal-mezza-maratona-di-ostuni-2027-04-25-half",
@@ -5279,7 +5267,8 @@
   "id": "aims-zurich-rock-n-roll-running-series-madrid-2027-04-25-marathon",
   "distance": "marathon",
   "city": "Madrid",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.rocknrollmadridrun.com"
  },
  {
   "id": "fidal-cod16353-5",
@@ -5585,7 +5574,8 @@
   "distanceKm": 42.195,
   "id": "aims-phoenix-energy-belfast-city-marathon-2027-05-02-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.belfastcitymarathon.com"
  },
  {
   "title": "Prague International Marathon",
@@ -5596,7 +5586,8 @@
   "distanceKm": 42.195,
   "id": "aims-prague-international-marathon-2027-05-02-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.runczech.com"
  },
  {
   "id": "fidal-trieste-21k-2027-05-02-half",
@@ -5707,7 +5698,8 @@
   "id": "aims-milton-keynes-marathon-half-marathon-2027-05-03-marathon",
   "distance": "marathon",
   "city": "Milton Keynes",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.mkmarathon.com"
  },
  {
   "id": "fidal-cod16469-5",
@@ -5882,7 +5874,8 @@
   "distanceKm": 42.195,
   "id": "aims-copenhagen-marathon-2027-05-09-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.copenhagenmarathon.dk"
  },
  {
   "id": "verified-energyvision-dwars-door-brugge-15-km-2027-05-09-15",
@@ -7092,6 +7085,21 @@
   "addedAt": "2026-12-06"
  },
  {
+  "id": "fidal-cod16651-10",
+  "title": "I^ Correre Donna",
+  "city": "Foggia",
+  "province": "FG",
+  "country": "Italia",
+  "date": "2027-06-06",
+  "distance": "10",
+  "distanceKm": 10.0,
+  "source": "https://www.fidal.it/calendario/I%5E-Correre-Donna/COD16651",
+  "sourceId": "COD16651",
+  "provider": "fidal",
+  "addedAt": "2026-12-06",
+  "region": "Puglia"
+ },
+ {
   "id": "fidal-cod16594-10",
   "title": "XIV^ La 10km del Parco Nord",
   "city": "Cinisello Balsamo",
@@ -7392,21 +7400,6 @@
   "distanceKm": 10.0,
   "source": "https://www.fidal.it/calendario/XII%5E-Memorial-Cristina-Calleri/COD16538",
   "sourceId": "COD16538",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Sicilia"
- },
- {
-  "id": "fidal-cod16672-10",
-  "title": "XII^ Per le Vie di Monreale",
-  "city": "Monreale",
-  "province": "PA",
-  "country": "Italia",
-  "date": "2027-06-20",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.fidal.it/calendario/XII%5E-Per-le-Vie-di-Monreale/COD16672",
-  "sourceId": "COD16672",
   "provider": "fidal",
   "addedAt": "2026-12-06",
   "region": "Sicilia"
@@ -10883,6 +10876,21 @@
   "region": "Piemonte"
  },
  {
+  "id": "fidal-cod16357-10",
+  "title": "VI^ XI Trofeo Equilibra - V Trofeo Nunzio Ganci Uno di Noi",
+  "city": "Palermo",
+  "province": "PA",
+  "country": "Italia",
+  "date": "2027-11-07",
+  "distance": "10",
+  "distanceKm": 10.0,
+  "source": "https://www.fidal.it/calendario/VI%5E-XI-Trofeo-Equilibra-V-Trofeo-Nunzio-Ganci-Uno-di-Noi/COD16357",
+  "sourceId": "COD16357",
+  "provider": "fidal",
+  "addedAt": "2026-12-06",
+  "region": "Sicilia"
+ },
+ {
   "id": "fidal-cod16751-5",
   "title": "XIV^ Rome 5K",
   "city": "Roma",
@@ -11380,21 +11388,6 @@
   "provider": "fidal",
   "addedAt": "2026-12-06",
   "region": "Emilia-Romagna"
- },
- {
-  "id": "fidal-cod16357-10",
-  "title": "VI^ XI Trofeo Equilibra - V Trofeo Nunzio Ganci Uno di Noi",
-  "city": "Palermo",
-  "province": "PA",
-  "country": "Italia",
-  "date": "2027-11-21",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.fidal.it/calendario/VI%5E-XI-Trofeo-Equilibra-V-Trofeo-Nunzio-Ganci-Uno-di-Noi/COD16357",
-  "sourceId": "COD16357",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Sicilia"
  },
  {
   "id": "fidal-verona-run-halfmarathon-2027-11-21-half",
