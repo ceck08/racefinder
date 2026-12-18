@@ -1,263 +1,5 @@
 [
  {
-  "id": "fidal-cod14712-10",
-  "title": "IX^ Trofeo Spazio Conad Vialarga",
-  "city": "Bologna",
-  "province": "BO",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.fidal.it/calendario/IX%5E-Trofeo-Spazio-Conad-Vialarga/COD14712",
-  "sourceId": "COD14712",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Emilia-Romagna"
- },
- {
-  "id": "fidal-cod14324-10.5",
-  "title": "I^ Mezza Maratona Citta' di Termini Imerese",
-  "city": "Termini Imerese",
-  "province": "PA",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "10.5",
-  "distanceKm": 10.5,
-  "source": "https://www.fidal.it/calendario/I%5E-Mezza-Maratona-Citta-di-Termini-Imerese/COD14324",
-  "sourceId": "COD14324",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Sicilia"
- },
- {
-  "id": "fidal-cod14324-half",
-  "title": "I^ Mezza Maratona Citta' di Termini Imerese",
-  "city": "Termini Imerese",
-  "province": "PA",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "half",
-  "distanceKm": 21.0975,
-  "source": "https://www.fidal.it/calendario/I%5E-Mezza-Maratona-Citta-di-Termini-Imerese/COD14324",
-  "sourceId": "COD14324",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Sicilia"
- },
- {
-  "id": "fidal-cod14932-5",
-  "title": "V^ 5K Fast",
-  "city": "Como",
-  "province": "CO",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "5",
-  "distanceKm": 5.0,
-  "source": "https://www.fidal.it/calendario/V%5E-5K-Fast/COD14932",
-  "sourceId": "COD14932",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Lombardia"
- },
- {
-  "id": "fidal-cod14601-half",
-  "title": "V^ La Sanremo International Half Marathon - La Mezza Maratona Int.le di Sanremo e della Riviera dei Fiori",
-  "city": "Sanremo",
-  "province": "IM",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "half",
-  "distanceKm": 21.0975,
-  "source": "https://www.fidal.it/calendario/V%5E-La-Sanremo-International-Half-Marathon-La-Mezza-Maratona-Int-le-di-Sanremo/COD14601",
-  "sourceId": "COD14601",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Liguria"
- },
- {
-  "title": "Valencia Trinidad Alfonso Marathon",
-  "country": "Spagna",
-  "date": "2026-12-06",
-  "source": "https://www.aims-worldrunning.org/races/891.html",
-  "provider": "aims",
-  "distanceKm": 42.195,
-  "id": "aims-valencia-trinidad-alfonso-marathon-2026-12-06-marathon",
-  "distance": "marathon",
-  "city": "Valencia",
-  "addedAt": "2026-12-06",
-  "website": "https://www.valenciaciudaddelrunning.com"
- },
- {
-  "id": "fidal-cod14832-5",
-  "title": "XII^ Run For Children",
-  "city": "La Spezia",
-  "province": "SP",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "5",
-  "distanceKm": 5.0,
-  "source": "https://www.fidal.it/calendario/XII%5E-Run-For-Children/COD14832",
-  "sourceId": "COD14832",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Liguria"
- },
- {
-  "id": "fidal-cod14602-marathon",
-  "title": "XI^ La Sanremo International Marathon - La Maratona Int.le di Sanremo e della Riviera dei Fiori",
-  "city": "Sanremo",
-  "province": "IM",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "marathon",
-  "distanceKm": 42.195,
-  "source": "https://www.fidal.it/calendario/XI%5E-La-Sanremo-International-Marathon-La-Maratona-Int-le-di-Sanremo-e-della/COD14602",
-  "sourceId": "COD14602",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Liguria"
- },
- {
-  "id": "fidal-cod14367-half",
-  "title": "XVIII^ CagliariRespira'26, 18a Mezza Maratona Int.le Citta' di Cagliari",
-  "city": "Cagliari",
-  "province": "CA",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "half",
-  "distanceKm": 21.0975,
-  "source": "https://www.fidal.it/calendario/XVIII%5E-CagliariRespira-26-18a-Mezza-Maratona-Int-le-Citta-di-Cagliari/COD14367",
-  "sourceId": "COD14367",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Sardegna"
- },
- {
-  "id": "fidal-cod14382-half",
-  "title": "XVI^ Mezzamaratona Citta' di Monopoli",
-  "city": "Monopoli",
-  "province": "BA",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "half",
-  "distanceKm": 21.0975,
-  "source": "https://www.fidal.it/calendario/XVI%5E-Mezzamaratona-Citta-di-Monopoli/COD14382",
-  "sourceId": "COD14382",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Puglia"
- },
- {
-  "id": "fidal-cod14246-half",
-  "title": "XV^ Como Lake Half Marathon",
-  "city": "Como",
-  "province": "CO",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "half",
-  "distanceKm": 21.0975,
-  "source": "https://www.fidal.it/calendario/XV%5E-Como-Lake-Half-Marathon/COD14246",
-  "sourceId": "COD14246",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Lombardia"
- },
- {
-  "id": "fidal-cod15874-marathon",
-  "title": "XXV^ Maratona di Latina",
-  "city": "Latina",
-  "province": "LT",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "marathon",
-  "distanceKm": 42.195,
-  "source": "https://www.fidal.it/calendario/XXV%5E-Maratona-di-Latina/COD15874",
-  "sourceId": "COD15874",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Lazio"
- },
- {
-  "id": "fidal-cod15122-10",
-  "title": "XXXIII^ Best Woman",
-  "city": "Fiumicino",
-  "province": "RM",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.fidal.it/calendario/XXXIII%5E-Best-Woman/COD15122",
-  "sourceId": "COD15122",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Lazio"
- },
- {
-  "id": "fidal-cod14671-10",
-  "title": "X^ 10 km di Capo Peloro - Trofeo Luigi Cacopardi",
-  "city": "Messina",
-  "province": "ME",
-  "country": "Italia",
-  "date": "2026-12-06",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.fidal.it/calendario/X%5E-10-km-di-Capo-Peloro-Trofeo-Luigi-Cacopardi/COD14671",
-  "sourceId": "COD14671",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Sicilia"
- },
- {
-  "id": "verified-mezza-maratona-giuseppe-cerone-2026-12-08-half",
-  "title": "Mezza Maratona Giuseppe Cerone",
-  "city": "San Miniato",
-  "country": "Italia",
-  "date": "2026-12-08",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/XV%5E-Mezza-Maratona-Giuseppe-Cerone-Citta-di-San-Miniato/COD14363",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.mezzamaratonasanminiato.it/regolamento-2026.htm",
-  "registration": {
-   "status": "closed",
-   "checkedAt": "2026-12-06",
-   "closes": "2026-12-06"
-  },
-  "sourceId": "COD14363",
-  "province": "PI",
-  "provider": "fidal",
-  "region": "Toscana"
- },
- {
-  "id": "verified-trofeo-podistico-seccagrande-2026-12-08-10",
-  "title": "Trofeo Podistico Seccagrande",
-  "city": "Ribera",
-  "country": "Italia",
-  "date": "2026-12-08",
-  "distance": "10",
-  "source": "https://www.fidal.it/calendario/XVII%5E-Trofeo-Podistico-Seccagrande/COD14889",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://calendario.fidal.it/files/REGOLAMENTO%20MANIFESTO%20GARA%20SECCAGRANDE%208%20DIC.%202026%20PDF%20%281%29.pdf",
-  "registration": {
-   "status": "closed",
-   "checkedAt": "2026-12-06"
-  },
-  "region": "Sicilia"
- },
- {
-  "id": "verified-chase-the-moon-queen-elizabeth-olympic-park-christmas-10k-2026-12-09-10",
-  "title": "Chase the Moon Queen Elizabeth Olympic Park Christmas 10K",
-  "city": "Londra",
-  "country": "Regno Unito",
-  "date": "2026-12-09",
-  "distance": "10",
-  "source": "https://www.runthrough.co.uk/event/chase-the-moon-queen-elizabeth-olympic-park-christmas-run-5k-10k-december-2026",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/chase-the-moon-queen-elizabeth-olympic-park-christmas-run-5k-10k-december-2026"
- },
- {
   "id": "verified-battersleigh-10k-2026-12-12-10",
   "title": "Battersleigh 10K",
   "city": "Londra",
@@ -5922,7 +5664,8 @@
   "distanceKm": 42.195,
   "id": "aims-generali-geneve-marathon-2027-05-09-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.generaligenevemarathon.com"
  },
  {
   "id": "event-great-bristol-run-2027-05-09-10",
@@ -6256,7 +5999,8 @@
   "distanceKm": 42.195,
   "id": "aims-three-hearts-marathon-2027-05-15-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.maraton-radenci.si"
  },
  {
   "id": "event-varyada-10k-run-2027-05-15-10",
@@ -6612,7 +6356,8 @@
   "distanceKm": 42.195,
   "id": "aims-salzburg-marathon-2027-05-23-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.salzburg-marathon.at"
  },
  {
   "id": "fidal-stracittadina-citta-di-l-aquila-2027-05-23-half",
@@ -6667,7 +6412,8 @@
   "distanceKm": 42.195,
   "id": "aims-wvv-marathon-wuerzburg-2027-05-23-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.wuerzburg-marathon.de"
  },
  {
   "id": "fidal-cod16365-10",
@@ -7082,7 +6828,8 @@
   "id": "aims-analog-devices-cork-city-marathon-half-marathon-and-10k-2027-06-06-marathon",
   "distance": "marathon",
   "city": "Cork",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.corkcitymarathon.ie"
  },
  {
   "id": "fidal-cod16651-10",
@@ -7339,7 +7086,8 @@
   "distanceKm": 42.195,
   "id": "aims-midnight-sun-marathon-2027-06-19-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.msm.no"
  },
  {
   "id": "piemonte-31a-stra-san-damiano-alpina-2027-06-20-10",
@@ -7387,7 +7135,8 @@
   "id": "aims-waterford-viking-marathon-2027-06-20-marathon",
   "distance": "marathon",
   "city": "Waterford",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.waterfordvikingmarathon.com"
  },
  {
   "id": "fidal-cod16538-10",
@@ -8228,6 +7977,28 @@
   "region": "Lombardia"
  },
  {
+  "title": "Vilnius Marathon",
+  "country": "Lituania",
+  "date": "2027-09-12",
+  "source": "https://www.aims-worldrunning.org/races/806.html",
+  "provider": "aims",
+  "distanceKm": 21.0975,
+  "id": "aims-vilnius-marathon-2027-09-12-half",
+  "distance": "half",
+  "addedAt": "2026-12-18"
+ },
+ {
+  "title": "Vilnius Marathon",
+  "country": "Lituania",
+  "date": "2027-09-12",
+  "source": "https://www.aims-worldrunning.org/races/806.html",
+  "provider": "aims",
+  "distanceKm": 42.195,
+  "id": "aims-vilnius-marathon-2027-09-12-marathon",
+  "distance": "marathon",
+  "addedAt": "2026-12-18"
+ },
+ {
   "title": "Volksbank-Münster-Marathon",
   "country": "Germania",
   "date": "2027-09-12",
@@ -8553,6 +8324,17 @@
   "provider": "fidal",
   "addedAt": "2026-12-06",
   "region": "Campania"
+ },
+ {
+  "title": "Walls Great Half Antwerpen",
+  "country": "Belgio",
+  "date": "2027-09-19",
+  "source": "https://www.aims-worldrunning.org/races/10046.html",
+  "provider": "aims",
+  "distanceKm": 21.0975,
+  "id": "aims-walls-great-half-antwerpen-2027-09-19-half",
+  "distance": "half",
+  "addedAt": "2026-12-18"
  },
  {
   "id": "fidal-cod16592-10",
@@ -9027,6 +8809,28 @@
   "website": "https://www.superhalfs.com/en/"
  },
  {
+  "title": "Generali Cologne Marathon",
+  "country": "Germania",
+  "date": "2027-10-03",
+  "source": "https://www.aims-worldrunning.org/races/841.html",
+  "provider": "aims",
+  "distanceKm": 21.0975,
+  "id": "aims-generali-cologne-marathon-2027-10-03-half",
+  "distance": "half",
+  "addedAt": "2026-12-18"
+ },
+ {
+  "title": "Generali Cologne Marathon",
+  "country": "Germania",
+  "date": "2027-10-03",
+  "source": "https://www.aims-worldrunning.org/races/841.html",
+  "provider": "aims",
+  "distanceKm": 42.195,
+  "id": "aims-generali-cologne-marathon-2027-10-03-marathon",
+  "distance": "marathon",
+  "addedAt": "2026-12-18"
+ },
+ {
   "id": "fidal-half-marathon-empoli-2027-10-03-half",
   "title": "Half Marathon Empoli",
   "city": "Empoli",
@@ -9100,6 +8904,17 @@
   "region": "Sicilia"
  },
  {
+  "title": "Košice Peace Marathon",
+  "country": "Slovacchia",
+  "date": "2027-10-03",
+  "source": "https://www.aims-worldrunning.org/races/834.html",
+  "provider": "aims",
+  "distanceKm": 42.195,
+  "id": "aims-kosice-peace-marathon-2027-10-03-marathon",
+  "distance": "marathon",
+  "addedAt": "2026-12-18"
+ },
+ {
   "id": "fidal-mantova-half-marathon-2027-10-03-half",
   "title": "Mantova Half Marathon",
   "city": "Mantova",
@@ -9135,6 +8950,28 @@
   "province": "VE",
   "provider": "fidal",
   "region": "Veneto"
+ },
+ {
+  "title": "Silesia Marathon",
+  "country": "Polonia",
+  "date": "2027-10-03",
+  "source": "https://www.aims-worldrunning.org/races/721.html",
+  "provider": "aims",
+  "distanceKm": 21.0975,
+  "id": "aims-silesia-marathon-2027-10-03-half",
+  "distance": "half",
+  "addedAt": "2026-12-18"
+ },
+ {
+  "title": "Silesia Marathon",
+  "country": "Polonia",
+  "date": "2027-10-03",
+  "source": "https://www.aims-worldrunning.org/races/721.html",
+  "provider": "aims",
+  "distanceKm": 42.195,
+  "id": "aims-silesia-marathon-2027-10-03-marathon",
+  "distance": "marathon",
+  "addedAt": "2026-12-18"
  },
  {
   "id": "fidal-telesia-half-marathon-telesia-21k-2027-10-03-half",
@@ -10076,6 +9913,18 @@
   "region": "Sardegna"
  },
  {
+  "title": "26th LOTTO Poznań Marathon",
+  "country": "Polonia",
+  "date": "2027-10-24",
+  "source": "https://www.aims-worldrunning.org/races/847.html",
+  "provider": "aims",
+  "distanceKm": 42.195,
+  "id": "aims-26th-lotto-poznan-marathon-2027-10-24-marathon",
+  "distance": "marathon",
+  "city": "Poznań",
+  "addedAt": "2026-12-18"
+ },
+ {
   "id": "piemonte-54-giro-delle-cascine-2027-10-24-10",
   "title": "54° Giro delle Cascine",
   "city": "Gaglianico",
@@ -10725,6 +10574,18 @@
   "region": "Calabria"
  },
  {
+  "title": "EDP Porto Marathon",
+  "country": "Portogallo",
+  "date": "2027-11-07",
+  "source": "https://www.aims-worldrunning.org/races/865.html",
+  "provider": "aims",
+  "distanceKm": 42.195,
+  "id": "aims-edp-porto-marathon-2027-11-07-marathon",
+  "distance": "marathon",
+  "city": "Porto",
+  "addedAt": "2026-12-18"
+ },
+ {
   "title": "French Riviera Marathon Nice-Cannes",
   "country": "Francia",
   "date": "2027-11-07",
@@ -11331,6 +11192,28 @@
   "region": "Campania"
  },
  {
+  "title": "Radisson Hotels Larnaka Marathon",
+  "country": "Cipro",
+  "date": "2027-11-21",
+  "source": "https://www.aims-worldrunning.org/races/10195.html",
+  "provider": "aims",
+  "distanceKm": 21.0975,
+  "id": "aims-radisson-hotels-larnaka-marathon-2027-11-21-half",
+  "distance": "half",
+  "addedAt": "2026-12-18"
+ },
+ {
+  "title": "Radisson Hotels Larnaka Marathon",
+  "country": "Cipro",
+  "date": "2027-11-21",
+  "source": "https://www.aims-worldrunning.org/races/10195.html",
+  "provider": "aims",
+  "distanceKm": 42.195,
+  "id": "aims-radisson-hotels-larnaka-marathon-2027-11-21-marathon",
+  "distance": "marathon",
+  "addedAt": "2026-12-18"
+ },
+ {
   "id": "fidal-savona-international-half-marathon-2027-11-21-half",
   "title": "Savona International Half Marathon",
   "city": "Savona",
@@ -11401,6 +11284,19 @@
   "sourceId": "COD16035",
   "province": "VR",
   "provider": "fidal",
+  "region": "Veneto"
+ },
+ {
+  "title": "Verona Run Marathon",
+  "country": "Italia",
+  "date": "2027-11-21",
+  "source": "https://www.aims-worldrunning.org/races/10116.html",
+  "provider": "aims",
+  "distanceKm": 21.0975,
+  "id": "aims-verona-run-marathon-2027-11-21-half",
+  "distance": "half",
+  "city": "Verona",
+  "addedAt": "2026-12-18",
   "region": "Veneto"
  },
  {
@@ -11817,6 +11713,18 @@
   "provider": "fidal",
   "addedAt": "2026-12-06",
   "region": "Lombardia"
+ },
+ {
+  "title": "Valencia Trinidad Alfonso Marathon",
+  "country": "Spagna",
+  "date": "2027-12-05",
+  "source": "https://www.aims-worldrunning.org/races/891.html",
+  "provider": "aims",
+  "distanceKm": 42.195,
+  "id": "aims-valencia-trinidad-alfonso-marathon-2027-12-05-marathon",
+  "distance": "marathon",
+  "city": "Valencia",
+  "addedAt": "2026-12-18"
  },
  {
   "id": "fidal-cod16633-5",
