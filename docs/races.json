@@ -1,400 +1,5 @@
 [
  {
-  "id": "verified-battersleigh-10k-2026-12-12-10",
-  "title": "Battersleigh 10K",
-  "city": "Londra",
-  "country": "Regno Unito",
-  "date": "2026-12-12",
-  "distance": "10",
-  "source": "https://www.runthrough.co.uk/event/battersleigh-5k-10k-half-marathon-december-2026",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/battersleigh-5k-10k-half-marathon-december-2026"
- },
- {
-  "id": "verified-battersleigh-half-marathon-2026-12-12-half",
-  "title": "Battersleigh Half Marathon",
-  "city": "Londra",
-  "country": "Regno Unito",
-  "date": "2026-12-12",
-  "distance": "half",
-  "source": "https://www.runthrough.co.uk/event/battersleigh-5k-10k-half-marathon-december-2026",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/battersleigh-5k-10k-half-marathon-december-2026"
- },
- {
-  "id": "verified-bokeski-marathon-sport-vision-10k-2026-12-12-10",
-  "title": "Bokeški Marathon · Sport Vision 10K",
-  "city": "Tivat",
-  "country": "Montenegro",
-  "date": "2026-12-12",
-  "distance": "10",
-  "source": "https://bokamarathon.com/en/",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://bokamarathon.com/en/trka/trka-na-10km/",
-  "registration": {
-   "status": "closed",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-run-dorney-lake-10k-2026-12-12-10",
-  "title": "Run Dorney Lake 10K",
-  "city": "Dorney",
-  "country": "Regno Unito",
-  "date": "2026-12-12",
-  "distance": "10",
-  "source": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
-  "registration": {
-   "status": "sold-out",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-run-dorney-lake-half-marathon-2026-12-12-half",
-  "title": "Run Dorney Lake Half Marathon",
-  "city": "Dorney",
-  "country": "Regno Unito",
-  "date": "2026-12-12",
-  "distance": "half",
-  "source": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/run-dorney-lake-half-marathon-10k-5k-december-2026",
-  "registration": {
-   "status": "sold-out",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-victoria-park-10k-2026-12-12-10",
-  "title": "Victoria Park 10K",
-  "city": "Londra",
-  "country": "Regno Unito",
-  "date": "2026-12-12",
-  "distance": "10",
-  "source": "https://www.runthrough.co.uk/event/victoria-park-half-marathon-10k-5k-december-2026",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/victoria-park-half-marathon-10k-5k-december-2026"
- },
- {
-  "id": "verified-victoria-park-half-marathon-2026-12-12-half",
-  "title": "Victoria Park Half Marathon",
-  "city": "Londra",
-  "country": "Regno Unito",
-  "date": "2026-12-12",
-  "distance": "half",
-  "source": "https://www.runthrough.co.uk/event/victoria-park-half-marathon-10k-5k-december-2026",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/victoria-park-half-marathon-10k-5k-december-2026"
- },
- {
-  "id": "verified-13-fatica-di-ercole-cinghiale-di-erimanto-2026-12-13-half",
-  "title": "13ª Fatica di Ercole · Cinghiale di Erimanto",
-  "city": "Policoro",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/IV%5E-13%C2%AA-Fatica-di-Ercole-Cinghiale-di-Erimanto-/COD14965",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.13faticaercole.it/",
-  "sourceId": "COD14965",
-  "province": "MT",
-  "provider": "fidal",
-  "region": "Basilicata"
- },
- {
-  "id": "verified-bergamo-ha-un-cuore-grande-10-km-2026-12-13-10-nc",
-  "title": "Bergamo ha un Cuore Grande · 10 km",
-  "city": "Bergamo",
-  "country": "Italia",
-  "region": "Lombardia",
-  "date": "2026-12-13",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://fiaspbergamo.it/manifestazioni/",
-  "website": "https://www.atleticapresezzo.it/calendario_atletica_presezzo_2026.htm",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive"
- },
- {
-  "id": "verified-bergamo-ha-un-cuore-grande-15-km-2026-12-13-15-nc",
-  "title": "Bergamo ha un Cuore Grande · 15 km",
-  "city": "Bergamo",
-  "country": "Italia",
-  "region": "Lombardia",
-  "date": "2026-12-13",
-  "distance": "15",
-  "distanceKm": 15.0,
-  "source": "https://fiaspbergamo.it/manifestazioni/",
-  "website": "https://www.atleticapresezzo.it/calendario_atletica_presezzo_2026.htm",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive"
- },
- {
-  "id": "verified-bergamo-ha-un-cuore-grande-4-km-2026-12-13-4-nc",
-  "title": "Bergamo ha un Cuore Grande · 4 km",
-  "city": "Bergamo",
-  "country": "Italia",
-  "region": "Lombardia",
-  "date": "2026-12-13",
-  "distance": "4",
-  "distanceKm": 4.0,
-  "source": "https://fiaspbergamo.it/manifestazioni/",
-  "website": "https://www.atleticapresezzo.it/calendario_atletica_presezzo_2026.htm",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive"
- },
- {
-  "id": "verified-bokeski-marathon-siro-half-marathon-2026-12-13-half",
-  "title": "Bokeški Marathon · SIRO Half Marathon",
-  "city": "Tivat / Kotor",
-  "country": "Montenegro",
-  "date": "2026-12-13",
-  "distance": "half",
-  "source": "https://bokamarathon.com/en/",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://bokamarathon.com/en/trka/polumaraton/",
-  "registration": {
-   "status": "closed",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-invernalissima-2026-12-13-half",
-  "title": "Invernalissima",
-  "city": "Bastia Umbra",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/XLVIII%5E-Invernalissima/COD14418",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://invernalissima.it/",
-  "sourceId": "COD14418",
-  "province": "PG",
-  "provider": "fidal",
-  "region": "Umbria"
- },
- {
-  "id": "verified-media-maraton-de-cordoba-2026-12-13-half",
-  "title": "Media Maratón de Córdoba",
-  "city": "Cordova",
-  "country": "Spagna",
-  "date": "2026-12-13",
-  "distance": "half",
-  "source": "https://mediamaratoncordoba.es/",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://mediamaratoncordoba.es/guia-del-corredor/",
-  "registration": {
-   "status": "sold-out",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-medio-maraton-de-sevilla-2026-12-13-half",
-  "title": "Medio Maratón de Sevilla",
-  "city": "Siviglia",
-  "country": "Spagna",
-  "date": "2026-12-13",
-  "distance": "half",
-  "source": "https://www.mediomaratondesevilla.es/mms-preguntas-frecuentes",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.mediomaratondesevilla.es/"
- },
- {
-  "id": "verified-mezza-maratona-del-tricolore-2026-12-13-half",
-  "title": "Mezza Maratona del Tricolore",
-  "city": "Reggio Emilia",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/III%5E-Mezza-Maratona-del-Tricolore/COD14364",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://calendario.fidal.it/files/Regolamento%20Mezza%20Maratona%20del%20Tricolore%202026.pdf#page=2",
-  "registration": {
-   "status": "closed",
-   "checkedAt": "2026-12-06"
-  },
-  "sourceId": "COD14364",
-  "province": "RE",
-  "provider": "fidal",
-  "region": "Emilia-Romagna"
- },
- {
-  "id": "verified-monza-christmas-run-10k-2026-12-13-10-nc",
-  "title": "Monza Christmas Run 10K",
-  "city": "Monza",
-  "country": "Italia",
-  "region": "Lombardia",
-  "date": "2026-12-13",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.socialtimeonlus.it/wp-content/uploads/2026/07/REGOLAMENTO-2.pdf",
-  "website": "https://www.socialtimeonlus.it/monza-christmas-run-2026/",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive",
-  "registration": {
-   "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://www.endu.net/it/events/monza-christmas-run",
-   "closes": "2026-12-10"
-  }
- },
- {
-  "id": "verified-monza-christmas-run-5k-2026-12-13-5-nc",
-  "title": "Monza Christmas Run 5K",
-  "city": "Monza",
-  "country": "Italia",
-  "region": "Lombardia",
-  "date": "2026-12-13",
-  "distance": "5",
-  "distanceKm": 5.0,
-  "source": "https://www.socialtimeonlus.it/wp-content/uploads/2026/07/REGOLAMENTO-2.pdf",
-  "website": "https://www.socialtimeonlus.it/monza-christmas-run-2026/",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive",
-  "registration": {
-   "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://www.endu.net/it/events/monza-christmas-run",
-   "closes": "2026-12-10"
-  }
- },
- {
-  "id": "verified-naturosa-catania-10-5-km-2026-12-13-10",
-  "title": "Naturosa Catania 10,5 km",
-  "city": "Catania",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "10",
-  "source": "https://www.maratonadicatania.it/index.php/10-5km/10-5km-regolamento",
-  "distanceKm": 10.5,
-  "addedAt": "2026-12-06",
-  "website": "https://www.maratonadicatania.it/index.php/10-5km/10-5km-regolamento",
-  "registration": {
-   "status": "closed",
-   "checkedAt": "2026-12-06"
-  },
-  "region": "Sicilia"
- },
- {
-  "id": "verified-naturosa-catania-half-marathon-2026-12-13-half",
-  "title": "Naturosa Catania Half Marathon",
-  "city": "Catania",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/VIII%5E-Naturosa-Half-Marathon/COD14334",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.maratonadicatania.it/index.php/21km/21km-regolamento",
-  "registration": {
-   "status": "closed",
-   "checkedAt": "2026-12-06"
-  },
-  "sourceId": "COD14334",
-  "province": "CT",
-  "provider": "fidal",
-  "region": "Sicilia"
- },
- {
-  "id": "verified-pas-ras-al-port-de-valencia-2026-12-13-10",
-  "title": "Pas Ras al Port de València",
-  "city": "Valencia",
-  "country": "Spagna",
-  "date": "2026-12-13",
-  "distance": "10",
-  "source": "https://www.fdmvalencia.es/es/eventos/pas-ras-al-port-de-valencia-2026/",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://www.pasras.es/"
- },
- {
-  "id": "verified-roma-urbs-mundi-2026-12-13-10",
-  "title": "Roma Urbs Mundi",
-  "city": "Roma",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "10",
-  "source": "https://www.fidal.it/calendario/XXIV%5E-Roma-Urbs-Mundi/COD15068",
-  "distanceKm": 10.0,
-  "addedAt": "2026-12-06",
-  "website": "https://www.romaurbsmundi.it/",
-  "registration": {
-   "status": "open",
-   "url": "https://in.njuko.com/roma-urbs-mundi-2026",
-   "checkedAt": "2026-12-06",
-   "closes": "2026-12-13"
-  },
-  "competition": "both",
-  "previousIds": [
-   "verified-roma-urbs-mundi-non-competitiva-2026-12-13-10-nc"
-  ],
-  "sourceId": "COD15068",
-  "province": "RM",
-  "provider": "fidal",
-  "region": "Lazio"
- },
- {
-  "id": "verified-salento-half-marathon-2026-12-13-half",
-  "title": "Salento Half Marathon",
-  "city": "Collepasso",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/XL%5E-Salento-Half-Marathon-2026/COD14420",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://calendario.fidal.it/files/45Regolamento%20SalentoHalfMarathon2026.pdf",
-  "sourceId": "COD14420",
-  "province": "LE",
-  "provider": "fidal",
-  "region": "Puglia"
- },
- {
-  "id": "fidal-cod14335-marathon",
-  "title": "VIII^ Naturosa Catania Marathon",
-  "city": "Catania",
-  "province": "CT",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "marathon",
-  "distanceKm": 42.195,
-  "source": "https://www.fidal.it/calendario/VIII%5E-Naturosa-Catania-Marathon/COD14335",
-  "sourceId": "COD14335",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Sicilia"
- },
- {
-  "id": "fidal-cod14365-marathon",
-  "title": "XXX^ Maratona di Reggio Emilia Citta' del Tricolore",
-  "city": "Reggio Nell'emilia",
-  "province": "RE",
-  "country": "Italia",
-  "date": "2026-12-13",
-  "distance": "marathon",
-  "distanceKm": 42.195,
-  "source": "https://www.fidal.it/calendario/XXX%5E-Maratona-di-Reggio-Emilia-Citta-del-Tricolore/COD14365",
-  "sourceId": "COD14365",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Emilia-Romagna"
- },
- {
   "id": "verified-chase-the-moon-battersea-park-10k-2026-12-16-10",
   "title": "Chase the Moon Battersea Park 10K",
   "city": "Londra",
@@ -7496,7 +7101,8 @@
   "id": "aims-islandsbanki-reykjavik-marathon-2027-08-21-marathon",
   "distance": "marathon",
   "city": "Reykjavík",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.rmi.is/en/"
  },
  {
   "id": "fidal-cod16467-10",
@@ -7548,7 +7154,8 @@
   "id": "aims-bjorn-borg-helsinki-marathon-2027-08-28-marathon",
   "distance": "marathon",
   "city": "Helsinki",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.helsinkimarathon.fi"
  },
  {
   "id": "aims-stavanger-marathon-2027-08-28-half",
@@ -7841,7 +7448,8 @@
   "distanceKm": 21.0975,
   "id": "aims-halfmarathon-altotting-2027-09-12-half",
   "distance": "half",
-  "addedAt": "2026-12-09"
+  "addedAt": "2026-12-09",
+  "website": "https://www.halbmarathon.de"
  },
  {
   "id": "fidal-cod16366-10",
@@ -7985,7 +7593,8 @@
   "distanceKm": 21.0975,
   "id": "aims-vilnius-marathon-2027-09-12-half",
   "distance": "half",
-  "addedAt": "2026-12-18"
+  "addedAt": "2026-12-18",
+  "website": "https://www.vilniusmarathon.lt"
  },
  {
   "title": "Vilnius Marathon",
@@ -7996,7 +7605,8 @@
   "distanceKm": 42.195,
   "id": "aims-vilnius-marathon-2027-09-12-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-18"
+  "addedAt": "2026-12-18",
+  "website": "https://www.vilniusmarathon.lt"
  },
  {
   "title": "Volksbank-Münster-Marathon",
@@ -8007,7 +7617,8 @@
   "distanceKm": 42.195,
   "id": "aims-volksbank-munster-marathon-2027-09-12-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.volksbank-muenster-marathon.de"
  },
  {
   "id": "fidal-cod16680-5",
@@ -10027,6 +9638,20 @@
   "addedAt": "2026-12-06"
  },
  {
+  "id": "fidal-laus-half-marathon-2027-10-31-half",
+  "title": "Laus Half Marathon",
+  "city": "Lodi",
+  "country": "Italia",
+  "date": "2027-10-24",
+  "distance": "half",
+  "source": "https://www.fidal.it/calendario/XII%5E-Laus-Half-Marathon/COD15951",
+  "distanceKm": 21.0975,
+  "sourceId": "COD15951",
+  "province": "LO",
+  "provider": "fidal",
+  "region": "Lombardia"
+ },
+ {
   "title": "Lausanne Marathon",
   "country": "Svizzera",
   "date": "2027-10-24",
@@ -10314,20 +9939,6 @@
   "provider": "fidal",
   "addedAt": "2026-12-06",
   "region": "Sicilia"
- },
- {
-  "id": "fidal-laus-half-marathon-2027-10-31-half",
-  "title": "Laus Half Marathon",
-  "city": "Lodi",
-  "country": "Italia",
-  "date": "2027-10-31",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/XII%5E-Laus-Half-Marathon/COD15951",
-  "distanceKm": 21.0975,
-  "sourceId": "COD15951",
-  "province": "LO",
-  "provider": "fidal",
-  "region": "Lombardia"
  },
  {
   "title": "Mainova Frankfurt Marathon",
