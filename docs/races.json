@@ -1,17 +1,5 @@
 [
  {
-  "id": "verified-chase-the-moon-battersea-park-10k-2026-12-16-10",
-  "title": "Chase the Moon Battersea Park 10K",
-  "city": "Londra",
-  "country": "Regno Unito",
-  "date": "2026-12-16",
-  "distance": "10",
-  "source": "https://www.runthrough.co.uk/event/chase-the-moon-battersea-park-5k-10k-december-2026",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/chase-the-moon-battersea-park-5k-10k-december-2026"
- },
- {
   "id": "verified-regent-s-park-10k-2026-12-19-10",
   "title": "Regent’s Park 10K",
   "city": "Londra",
@@ -4177,6 +4165,21 @@
   "region": "Lombardia"
  },
  {
+  "id": "fidal-cod16899-10",
+  "title": "VI^ Fuggi a Foggia",
+  "city": "Foggia",
+  "province": "FG",
+  "country": "Italia",
+  "date": "2027-04-18",
+  "distance": "10",
+  "distanceKm": 10.0,
+  "source": "https://www.fidal.it/calendario/VI%5E-Fuggi-a-Foggia/COD16899",
+  "sourceId": "COD16899",
+  "provider": "fidal",
+  "addedAt": "2026-12-24",
+  "region": "Puglia"
+ },
+ {
   "id": "fidal-cod16744-10",
   "title": "V^ Ponte Night Run",
   "city": "Perugia",
@@ -5316,6 +5319,21 @@
   "source": "https://athleticsmalta.com/wp-content/uploads/2026/10/2027-Road-Running-Calendar-FINAL-1.pdf"
  },
  {
+  "id": "fidal-cod16902-half",
+  "title": "III^ Mezza Maratona del Medio Basento",
+  "city": "Garaguso Scalo",
+  "province": "MT",
+  "country": "Italia",
+  "date": "2027-05-09",
+  "distance": "half",
+  "distanceKm": 21.0975,
+  "source": "https://www.fidal.it/calendario/III%5E-Mezza-Maratona-del-Medio-Basento/COD16902",
+  "sourceId": "COD16902",
+  "provider": "fidal",
+  "addedAt": "2026-12-24",
+  "region": "Basilicata"
+ },
+ {
   "id": "fidal-cod16320-5",
   "title": "II^ Memorial Roberto Berghi",
   "city": "Milano",
@@ -6286,6 +6304,21 @@
   "region": "Lombardia"
  },
  {
+  "id": "fidal-cod16901-half",
+  "title": "XIV^ Taranto nel Cuore",
+  "city": "Taranto",
+  "province": "TA",
+  "country": "Italia",
+  "date": "2027-06-02",
+  "distance": "half",
+  "distanceKm": 21.0975,
+  "source": "https://www.fidal.it/calendario/XIV%5E-Taranto-nel-Cuore/COD16901",
+  "sourceId": "COD16901",
+  "provider": "fidal",
+  "addedAt": "2026-12-24",
+  "region": "Puglia"
+ },
+ {
   "id": "piemonte-10a-ntturna-di-villafalletto-2027-06-03-10",
   "title": "10a Ntturna di Villafalletto",
   "city": "Villafalletto",
@@ -7019,6 +7052,21 @@
   "provider": "fidal",
   "addedAt": "2026-12-06",
   "region": "Marche"
+ },
+ {
+  "id": "fidal-cod16906-10",
+  "title": "I^ Trofeo Int.le di Caltavuturo",
+  "city": "Caltavuturo",
+  "province": "PA",
+  "country": "Italia",
+  "date": "2027-07-29",
+  "distance": "10",
+  "distanceKm": 10.0,
+  "source": "https://www.fidal.it/calendario/I%5E-Trofeo-Int-le-di-Caltavuturo/COD16906",
+  "sourceId": "COD16906",
+  "provider": "fidal",
+  "addedAt": "2026-12-24",
+  "region": "Sicilia"
  },
  {
   "id": "malta-midsummer-night-run-2027-07-30-10",
@@ -7945,7 +7993,8 @@
   "distanceKm": 21.0975,
   "id": "aims-walls-great-half-antwerpen-2027-09-19-half",
   "distance": "half",
-  "addedAt": "2026-12-18"
+  "addedAt": "2026-12-18",
+  "website": "https://www.linkeroevertmarathon.com"
  },
  {
   "id": "fidal-cod16592-10",
@@ -8078,7 +8127,8 @@
   "distanceKm": 42.195,
   "id": "aims-27th-international-wachaumarathon-2027-09-26-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.wachaumarathon.com"
  },
  {
   "id": "piemonte-38-gran-premio-parco-commerciale-le-fornaci-2027-09-26-10",
@@ -8117,7 +8167,8 @@
   "distanceKm": 42.195,
   "id": "aims-generali-berlin-marathon-2027-09-26-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.generali-berlin-marathon.com"
  },
  {
   "title": "H.C. Andersen Marathon",
@@ -8128,7 +8179,8 @@
   "distanceKm": 42.195,
   "id": "aims-h-c-andersen-marathon-2027-09-26-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.hcamarathon.com"
  },
  {
   "id": "fidal-cod16844-10",
@@ -10665,6 +10717,21 @@
   "region": "Emilia-Romagna"
  },
  {
+  "id": "fidal-cod16905-half",
+  "title": "XXV^ Garda Trentino Half Marathon",
+  "city": "Riva Del Garda",
+  "province": "TN",
+  "country": "Italia",
+  "date": "2027-11-14",
+  "distance": "half",
+  "distanceKm": 21.0975,
+  "source": "https://www.fidal.it/calendario/XXV%5E-Garda-Trentino-Half-Marathon/COD16905",
+  "sourceId": "COD16905",
+  "provider": "fidal",
+  "addedAt": "2026-12-24",
+  "region": "Trentino-Alto Adige"
+ },
+ {
   "id": "fidal-cod16018-marathon",
   "title": "XXXII^ TUI Palermo Marathon",
   "city": "Palermo",
@@ -11710,6 +11777,21 @@
   "province": "PI",
   "provider": "fidal",
   "region": "Toscana"
+ },
+ {
+  "id": "fidal-cod16904-10",
+  "title": "XIII^ Trofeo Citta' di Nola",
+  "city": "Nola",
+  "province": "NA",
+  "country": "Italia",
+  "date": "2027-12-19",
+  "distance": "10",
+  "distanceKm": 10.0,
+  "source": "https://www.fidal.it/calendario/XIII%5E-Trofeo-Citta-di-Nola/COD16904",
+  "sourceId": "COD16904",
+  "provider": "fidal",
+  "addedAt": "2026-12-24",
+  "region": "Campania"
  },
  {
   "id": "fidal-cod16621-10",
