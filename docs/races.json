@@ -1,17 +1,5 @@
 [
  {
-  "id": "verified-regent-s-park-10k-2026-12-19-10",
-  "title": "Regent’s Park 10K",
-  "city": "Londra",
-  "country": "Regno Unito",
-  "date": "2026-12-19",
-  "distance": "10",
-  "source": "https://www.runthrough.co.uk/event/regents-park-5k-10k-december-2026",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://www.runthrough.co.uk/event/regents-park-5k-10k-december-2026"
- },
- {
   "id": "verified-10k-arancia-di-ribera-d-o-p-2026-12-20-10",
   "title": "10K Arancia di Ribera D.O.P.",
   "city": "Ribera",
@@ -8296,7 +8284,8 @@
   "distanceKm": 42.195,
   "id": "aims-loch-ness-marathon-2027-09-26-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.caledoniangroupevents.co.uk/loch-ness-marathon"
  },
  {
   "id": "fidal-pantano-half-marathon-2027-09-26-half",
@@ -8420,7 +8409,8 @@
   "id": "aims-tartu-city-marathon-2027-10-02-marathon",
   "distance": "marathon",
   "city": "Tartu",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.tartumaraton.ee"
  },
  {
   "id": "piemonte-40a-strarivoli-2027-10-03-10",
@@ -8575,7 +8565,8 @@
   "distanceKm": 42.195,
   "id": "aims-kosice-peace-marathon-2027-10-03-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-18"
+  "addedAt": "2026-12-18",
+  "website": "https://www.kosicemarathon.com"
  },
  {
   "id": "fidal-mantova-half-marathon-2027-10-03-half",
