@@ -892,30 +892,37 @@
   "distance": "half",
   "source": "https://www.fidal.it/calendario/XIV%5E-Bergamo-Half-Marathon/COD16137",
   "distanceKm": 21.0975,
-  "website": "https://followyourpassion.it",
+  "website": "https://followyourpassion.it/bergamohalfmarathon/",
   "facebook": "https://www.facebook.com/followyourpassionita",
   "sourceId": "COD16137",
   "province": "BG",
   "provider": "fidal",
-  "region": "Lombardia"
+  "region": "Lombardia",
+  "registration": {
+   "status": "open",
+   "url": "https://in.followyourpassion.it/bergamo-half-marathon-2027",
+   "checkedAt": "2026-12-27",
+   "closes": "2027-01-28"
+  }
  },
  {
   "id": "verified-bergamo-half-marathon-10-km-non-competitiva-2027-01-31-10-nc",
-  "title": "Bergamo Half Marathon · 10 km non competitiva",
+  "title": "Bergamo Half Marathon · 10 km",
   "city": "Bergamo",
   "country": "Italia",
   "region": "Lombardia",
   "date": "2027-01-31",
   "distance": "10",
-  "distanceKm": 10.0,
+  "distanceKm": 10,
   "source": "https://followyourpassion.it/wp-content/uploads/2026/10/Reg-Bergamo-HM-Non-Comp-IT-2027-v3-1.pdf",
   "website": "https://followyourpassion.it/bergamohalfmarathon/",
   "addedAt": "2026-12-06",
-  "competition": "non-competitive",
+  "competition": "both",
   "registration": {
    "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://in.followyourpassion.it/bergamo-half-marathon-2027"
+   "url": "https://in.followyourpassion.it/bergamo-half-marathon-2027",
+   "checkedAt": "2026-12-27",
+   "closes": "2027-01-28"
   }
  },
  {
@@ -2107,12 +2114,20 @@
   "country": "Italia",
   "date": "2027-03-07",
   "distance": "10",
-  "distanceKm": 10.0,
+  "distanceKm": 10,
   "source": "https://www.fidal.it/calendario/III%5E-Pu-Ma-Ten/COD16605",
   "sourceId": "COD16605",
   "provider": "fidal",
   "addedAt": "2026-12-06",
-  "region": "Lombardia"
+  "region": "Lombardia",
+  "website": "https://www.pumachrono.com/eventi-in-corso/pu-ma-ten-2027",
+  "registration": {
+   "status": "open",
+   "url": "https://live.idchronos.it/it/gara/8833/puma-ten",
+   "checkedAt": "2026-12-27",
+   "closes": "2027-03-05"
+  },
+  "competition": "both"
  },
  {
   "id": "fidal-cod16635-10",
@@ -5543,12 +5558,20 @@
   "country": "Italia",
   "date": "2027-05-14",
   "distance": "5",
-  "distanceKm": 5.0,
+  "distanceKm": 5,
   "source": "https://www.fidal.it/calendario/VI%5E-Memorial-Francesca-Pirali/COD16604",
   "sourceId": "COD16604",
   "provider": "fidal",
   "addedAt": "2026-12-06",
-  "region": "Lombardia"
+  "region": "Lombardia",
+  "website": "https://www.girodelvaresotto.it/",
+  "registration": {
+   "status": "open",
+   "url": "https://live.idchronos.it/it/gara/8881/27-giro-del-varesotto-1tappa-busto-arsizio-6-memorial-francesca-pirali",
+   "checkedAt": "2026-12-27",
+   "closes": "2027-05-12"
+  },
+  "competition": "both"
  },
  {
   "id": "verified-jesolo-moonlight-10k-non-competitiva-2027-05-15-10",
@@ -5811,12 +5834,20 @@
   "country": "Italia",
   "date": "2027-05-21",
   "distance": "5",
-  "distanceKm": 5.0,
+  "distanceKm": 5,
   "source": "https://www.fidal.it/calendario/V%5E-Memorial-Vittorio-Magnoni/COD16603",
   "sourceId": "COD16603",
   "provider": "fidal",
   "addedAt": "2026-12-06",
-  "region": "Lombardia"
+  "region": "Lombardia",
+  "website": "https://www.girodelvaresotto.it/",
+  "registration": {
+   "status": "open",
+   "url": "https://live.idchronos.it/it/gara/8883/27-giro-del-varesotto-2tappa-casorate-sempione-6-memorial-vittorio-magnoni",
+   "checkedAt": "2026-12-27",
+   "closes": "2027-05-19"
+  },
+  "competition": "both"
  },
  {
   "id": "verified-100-km-del-passatore-2027-05-22-100",
@@ -6104,12 +6135,20 @@
   "country": "Italia",
   "date": "2027-05-28",
   "distance": "5",
-  "distanceKm": 5.0,
+  "distanceKm": 5,
   "source": "https://www.fidal.it/calendario/XVI%5E-CorriArsago/COD16671",
   "sourceId": "COD16671",
   "provider": "fidal",
   "addedAt": "2026-12-06",
-  "region": "Lombardia"
+  "region": "Lombardia",
+  "website": "https://www.girodelvaresotto.it/",
+  "registration": {
+   "status": "open",
+   "url": "https://live.idchronos.it/it/gara/8884/27-giro-del-varesotto-3tappa-arsago-seprio-5-memorial-corri-per-il-gaspa",
+   "checkedAt": "2026-12-27",
+   "closes": "2027-05-26"
+  },
+  "competition": "both"
  },
  {
   "id": "fidal-cod16731-10",
@@ -6325,12 +6364,20 @@
   "country": "Italia",
   "date": "2027-06-04",
   "distance": "5",
-  "distanceKm": 5.0,
+  "distanceKm": 5,
   "source": "https://www.fidal.it/calendario/II%5E-Cassano-5K-Fast-Race/COD16602",
   "sourceId": "COD16602",
   "provider": "fidal",
   "addedAt": "2026-12-06",
-  "region": "Lombardia"
+  "region": "Lombardia",
+  "website": "https://www.girodelvaresotto.it/",
+  "registration": {
+   "status": "open",
+   "url": "https://live.idchronos.it/it/gara/8885/27-giro-del-varesotto-4tappa-cassano-magnago-2-un-giro-per-cassano",
+   "checkedAt": "2026-12-27",
+   "closes": "2027-06-02"
+  },
+  "competition": "both"
  },
  {
   "id": "fidal-cod16565-5",
@@ -6525,12 +6572,20 @@
   "country": "Italia",
   "date": "2027-06-09",
   "distance": "5",
-  "distanceKm": 5.0,
+  "distanceKm": 5,
   "source": "https://www.fidal.it/calendario/XIII%5E-Memorial-Laura-Prati/COD16601",
   "sourceId": "COD16601",
   "provider": "fidal",
   "addedAt": "2026-12-06",
-  "region": "Lombardia"
+  "region": "Lombardia",
+  "website": "https://www.girodelvaresotto.it/",
+  "registration": {
+   "status": "open",
+   "url": "https://live.idchronos.it/it/gara/8886/27-giro-del-varesotto-5tappa-cardano-al-campo-13-memorial-laura-prati",
+   "checkedAt": "2026-12-27",
+   "closes": "2027-06-07"
+  },
+  "competition": "both"
  },
  {
   "id": "aims-bjorn-borg-helsinki-half-marathon-2027-06-12-half",
