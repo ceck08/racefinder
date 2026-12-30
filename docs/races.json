@@ -1,284 +1,5 @@
 [
  {
-  "id": "verified-10k-arancia-di-ribera-d-o-p-2026-12-20-10",
-  "title": "10K Arancia di Ribera D.O.P.",
-  "city": "Ribera",
-  "country": "Italia",
-  "date": "2026-12-20",
-  "distance": "10",
-  "source": "https://www.fidal.it/calendario/I%5E-10-Km/COD16167",
-  "distanceKm": 10.0,
-  "addedAt": "2026-12-06",
-  "website": "https://calendario.fidal.it/files/19Regolamento%20VIII%20Half%20Marathon%20Ribera%2B10K.pdf",
-  "registration": {
-   "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://www.endu.net/it/events/half-marathon-arancia-di-ribera-dop/book",
-   "closes": "2026-12-14"
-  },
-  "sourceId": "COD16167",
-  "province": "AG",
-  "provider": "fidal",
-  "region": "Sicilia"
- },
- {
-  "id": "verified-adigeo-verona-christmas-run-10-km-2026-12-20-10-nc",
-  "title": "Adigeo Verona Christmas Run · 10 km",
-  "city": "Verona",
-  "country": "Italia",
-  "region": "Veneto",
-  "date": "2026-12-20",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.veronachristmasrun.it/regolamento",
-  "website": "https://www.veronachristmasrun.it/",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive",
-  "registration": {
-   "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://www.veronachristmasrun.it/iscrizioni",
-   "closes": "2026-12-16"
-  }
- },
- {
-  "id": "verified-adigeo-verona-christmas-run-5-km-2026-12-20-5-nc",
-  "title": "Adigeo Verona Christmas Run · 5 km",
-  "city": "Verona",
-  "country": "Italia",
-  "region": "Veneto",
-  "date": "2026-12-20",
-  "distance": "5",
-  "distanceKm": 5.0,
-  "source": "https://www.veronachristmasrun.it/regolamento",
-  "website": "https://www.veronachristmasrun.it/",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive",
-  "registration": {
-   "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://www.veronachristmasrun.it/iscrizioni",
-   "closes": "2026-12-16"
-  }
- },
- {
-  "id": "verified-christmas-run-maratona-di-pisa-2026-12-20-7-nc",
-  "title": "Christmas Run · Maratona di Pisa",
-  "city": "Pisa",
-  "country": "Italia",
-  "region": "Toscana",
-  "date": "2026-12-20",
-  "distance": "7",
-  "distanceKm": 7.0,
-  "source": "https://www.comune.pisa.it/Novita/Notizie/Sport-nuovo-percorso-per-la-XXVII-Maratona-di-Pisa-e-La-Pisanina-Mezza-Maratona",
-  "website": "https://maratonadipisa.com/christmas-run/",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive",
-  "registration": {
-   "status": "open",
-   "url": "https://www.endu.net/it/events/maratonadipisa",
-   "closes": "2026-12-14",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-corrida-del-progresso-2026-12-20-half",
-  "title": "Corrida del Progresso",
-  "city": "Castel Maggiore",
-  "country": "Italia",
-  "date": "2026-12-20",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/XLVII%5E-Corrida-del-Progresso/COD14743",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://corridadelprogresso.it/halfmarathon/",
-  "registration": {
-   "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://www.endu.net/it/events/corrida-del-progresso/book",
-   "closes": "2026-12-14"
-  },
-  "competition": "competitive",
-  "sourceId": "COD14743",
-  "province": "BO",
-  "provider": "fidal",
-  "region": "Emilia-Romagna"
- },
- {
-  "id": "verified-corrida-del-progresso-family-run-13-4-km-2026-12-20-13.4-nc",
-  "title": "Corrida del Progresso · Family Run 13,4 km",
-  "city": "Castel Maggiore",
-  "country": "Italia",
-  "region": "Emilia-Romagna",
-  "date": "2026-12-20",
-  "distance": "13.4",
-  "distanceKm": 13.4,
-  "source": "https://corridadelprogresso.it/wp-content/uploads/2026/12/CORRIDA-camminata-26.pdf",
-  "website": "https://corridadelprogresso.it/family-run/",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive",
-  "registration": {
-   "status": "on-site",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-corrida-del-progresso-family-run-7-3-km-2026-12-20-7.3-nc",
-  "title": "Corrida del Progresso · Family Run 7,3 km",
-  "city": "Castel Maggiore",
-  "country": "Italia",
-  "region": "Emilia-Romagna",
-  "date": "2026-12-20",
-  "distance": "7.3",
-  "distanceKm": 7.3,
-  "source": "https://corridadelprogresso.it/wp-content/uploads/2026/12/CORRIDA-camminata-26.pdf",
-  "website": "https://corridadelprogresso.it/family-run/",
-  "addedAt": "2026-12-06",
-  "competition": "non-competitive",
-  "registration": {
-   "status": "on-site",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-grandapulia-71100-run-2026-12-20-10",
-  "title": "Grandapulia 71100 Run",
-  "city": "Foggia",
-  "country": "Italia",
-  "date": "2026-12-20",
-  "distance": "10",
-  "source": "https://www.fidal.it/calendario/I%5E-Grandapulia-71100-Run/COD15555",
-  "distanceKm": 10.0,
-  "addedAt": "2026-12-06",
-  "website": "https://calendario.fidal.it/files/REGOLAMENTO%20UFFICIALE%20GRANDAPULIA.pdf#page=2",
-  "sourceId": "COD15555",
-  "province": "FG",
-  "provider": "fidal",
-  "region": "Puglia"
- },
- {
-  "id": "verified-half-marathon-arancia-di-ribera-d-o-p-2026-12-20-half",
-  "title": "Half Marathon Arancia di Ribera D.O.P.",
-  "city": "Ribera",
-  "country": "Italia",
-  "date": "2026-12-20",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/VIII%5E-Half-Marathon-Arancia-di-Ribera-D-O-P-/COD14296",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://calendario.fidal.it/files/19Regolamento%20VIII%20Half%20Marathon%20Ribera%2B10K.pdf",
-  "registration": {
-   "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://www.endu.net/it/events/half-marathon-arancia-di-ribera-dop/book",
-   "closes": "2026-12-14"
-  },
-  "sourceId": "COD14296",
-  "province": "AG",
-  "provider": "fidal",
-  "region": "Sicilia"
- },
- {
-  "id": "verified-la-pisanina-mezza-maratona-di-pisa-2026-12-20-half",
-  "title": "La Pisanina · Mezza Maratona di Pisa",
-  "city": "Pisa",
-  "country": "Italia",
-  "date": "2026-12-20",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/XIX%5E-Mezza-Maratona-di-Pisa-La-Pisanina/COD14398",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://maratonadipisa.com/regolamento-pisanina/",
-  "registration": {
-   "status": "open",
-   "checkedAt": "2026-12-06",
-   "url": "https://www.endu.net/it/events/maratonadipisa/book"
-  },
-  "sourceId": "COD14398",
-  "province": "PI",
-  "provider": "fidal",
-  "region": "Toscana"
- },
- {
-  "id": "verified-maratonina-della-citta-murata-2026-12-20-half",
-  "title": "Maratonina della Città Murata",
-  "city": "Cittadella",
-  "country": "Italia",
-  "date": "2026-12-20",
-  "distance": "half",
-  "source": "https://www.fidal.it/calendario/XX%5E-Maratonina-della-Citta-Murata/COD14267",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.maratoneticittadellesi.it/maratonina-citta-murata/",
-  "registration": {
-   "status": "sold-out",
-   "checkedAt": "2026-12-06"
-  },
-  "sourceId": "COD14267",
-  "province": "PD",
-  "provider": "fidal",
-  "region": "Veneto"
- },
- {
-  "id": "verified-media-maraton-sevilla-los-palacios-2026-12-20-half",
-  "title": "Media Maratón Sevilla–Los Palacios",
-  "city": "Siviglia / Los Palacios y Villafranca",
-  "country": "Spagna",
-  "date": "2026-12-20",
-  "distance": "half",
-  "source": "https://mediamaraton.lospalacios.org/",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://mediamaraton.lospalacios.org/",
-  "registration": {
-   "status": "closed",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-media-maraton-de-vitoria-gasteiz-2026-12-20-half",
-  "title": "Media Maratón de Vitoria-Gasteiz",
-  "city": "Vitoria-Gasteiz",
-  "country": "Spagna",
-  "date": "2026-12-20",
-  "distance": "half",
-  "source": "https://www.mediamaratonvitoriagasteiz.com/reglamento/",
-  "distanceKm": 21.0975,
-  "addedAt": "2026-12-06",
-  "website": "https://www.mediamaratonvitoriagasteiz.com/inscripciones-agotadas/",
-  "registration": {
-   "status": "sold-out",
-   "checkedAt": "2026-12-06"
-  }
- },
- {
-  "id": "verified-urbana-internacional-iurreta-10k-2026-12-20-10",
-  "title": "Urbana Internacional Iurreta 10K",
-  "city": "Iurreta",
-  "country": "Spagna",
-  "date": "2026-12-20",
-  "distance": "10",
-  "source": "https://atletismorfea.es/calendario/campeonato/lxii-urbana-internacional-iurreta-10k",
-  "distanceKm": 10,
-  "addedAt": "2026-12-06",
-  "website": "https://inscripcion.kirolprobak.com/inscripcion/xlii-iurreta-hiri-proba-urbana-iurreta-10k/"
- },
- {
-  "id": "fidal-cod14399-marathon",
-  "title": "XXVII^ Maratona di Pisa",
-  "city": "Pisa",
-  "province": "PI",
-  "country": "Italia",
-  "date": "2026-12-20",
-  "distance": "marathon",
-  "distanceKm": 42.195,
-  "source": "https://www.fidal.it/calendario/XXVII%5E-Maratona-di-Pisa/COD14399",
-  "sourceId": "COD14399",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Toscana"
- },
- {
   "id": "verified-corrida-de-houilles-la-populaire-2026-12-27-10",
   "title": "Corrida de Houilles · La Populaire",
   "city": "Houilles",
@@ -2114,7 +1835,7 @@
   "country": "Italia",
   "date": "2027-03-07",
   "distance": "10",
-  "distanceKm": 10,
+  "distanceKm": 10.0,
   "source": "https://www.fidal.it/calendario/III%5E-Pu-Ma-Ten/COD16605",
   "sourceId": "COD16605",
   "provider": "fidal",
@@ -5436,21 +5157,6 @@
   "region": "Calabria"
  },
  {
-  "id": "fidal-cod16743-10",
-  "title": "V^ Run for",
-  "city": "Foggia",
-  "province": "FG",
-  "country": "Italia",
-  "date": "2027-05-09",
-  "distance": "10",
-  "distanceKm": 10.0,
-  "source": "https://www.fidal.it/calendario/V%5E-Run-for/COD16743",
-  "sourceId": "COD16743",
-  "provider": "fidal",
-  "addedAt": "2026-12-06",
-  "region": "Puglia"
- },
- {
   "id": "fidal-cod16551-10",
   "title": "XIII^ Corri con Gioia",
   "city": "Gioia Del Colle",
@@ -5558,7 +5264,7 @@
   "country": "Italia",
   "date": "2027-05-14",
   "distance": "5",
-  "distanceKm": 5,
+  "distanceKm": 5.0,
   "source": "https://www.fidal.it/calendario/VI%5E-Memorial-Francesca-Pirali/COD16604",
   "sourceId": "COD16604",
   "provider": "fidal",
@@ -5812,6 +5518,21 @@
   "region": "Liguria"
  },
  {
+  "id": "fidal-cod16743-10",
+  "title": "V^ Run for",
+  "city": "Foggia",
+  "province": "FG",
+  "country": "Italia",
+  "date": "2027-05-16",
+  "distance": "10",
+  "distanceKm": 10.0,
+  "source": "https://www.fidal.it/calendario/V%5E-Run-for/COD16743",
+  "sourceId": "COD16743",
+  "provider": "fidal",
+  "addedAt": "2026-12-06",
+  "region": "Puglia"
+ },
+ {
   "id": "fidal-cod16580-10",
   "title": "XXVI^ Trofeo Citta' di Sacile",
   "city": "Sacile",
@@ -5834,7 +5555,7 @@
   "country": "Italia",
   "date": "2027-05-21",
   "distance": "5",
-  "distanceKm": 5,
+  "distanceKm": 5.0,
   "source": "https://www.fidal.it/calendario/V%5E-Memorial-Vittorio-Magnoni/COD16603",
   "sourceId": "COD16603",
   "provider": "fidal",
@@ -6135,7 +5856,7 @@
   "country": "Italia",
   "date": "2027-05-28",
   "distance": "5",
-  "distanceKm": 5,
+  "distanceKm": 5.0,
   "source": "https://www.fidal.it/calendario/XVI%5E-CorriArsago/COD16671",
   "sourceId": "COD16671",
   "provider": "fidal",
@@ -6364,7 +6085,7 @@
   "country": "Italia",
   "date": "2027-06-04",
   "distance": "5",
-  "distanceKm": 5,
+  "distanceKm": 5.0,
   "source": "https://www.fidal.it/calendario/II%5E-Cassano-5K-Fast-Race/COD16602",
   "sourceId": "COD16602",
   "provider": "fidal",
@@ -6572,7 +6293,7 @@
   "country": "Italia",
   "date": "2027-06-09",
   "distance": "5",
-  "distanceKm": 5,
+  "distanceKm": 5.0,
   "source": "https://www.fidal.it/calendario/XIII%5E-Memorial-Laura-Prati/COD16601",
   "sourceId": "COD16601",
   "provider": "fidal",
@@ -8669,7 +8390,8 @@
   "distanceKm": 21.0975,
   "id": "aims-silesia-marathon-2027-10-03-half",
   "distance": "half",
-  "addedAt": "2026-12-18"
+  "addedAt": "2026-12-18",
+  "website": "https://www.silesiamarathon.pl/en/"
  },
  {
   "title": "Silesia Marathon",
@@ -8680,7 +8402,8 @@
   "distanceKm": 42.195,
   "id": "aims-silesia-marathon-2027-10-03-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-18"
+  "addedAt": "2026-12-18",
+  "website": "https://www.silesiamarathon.pl/en/"
  },
  {
   "id": "fidal-telesia-half-marathon-telesia-21k-2027-10-03-half",
@@ -8900,7 +8623,8 @@
   "distanceKm": 42.195,
   "id": "aims-edp-lisbon-marathon-2027-10-09-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.maratonaclubedeportugal.com"
  },
  {
   "id": "piemonte-24a-strafossano-agonistica-2027-10-10-10",
@@ -8938,7 +8662,8 @@
   "distanceKm": 42.195,
   "id": "aims-3-country-sparkasse-marathon-2027-10-10-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.sparkasse-3-laender-marathon.at"
  },
  {
   "id": "fidal-corripavia-half-marathon-2027-10-10-half",
@@ -9347,6 +9072,21 @@
   "provider": "fidal",
   "addedAt": "2026-12-06",
   "region": "Sicilia"
+ },
+ {
+  "id": "fidal-cod16344-10",
+  "title": "II^ ITT Motion Run - La Dieci Senza Freni",
+  "city": "Barge",
+  "province": "CN",
+  "country": "Italia",
+  "date": "2027-10-17",
+  "distance": "10",
+  "distanceKm": 10.0,
+  "source": "https://www.fidal.it/calendario/II%5E-ITT-Motion-Run-La-Dieci-Senza-Freni/COD16344",
+  "sourceId": "COD16344",
+  "provider": "fidal",
+  "addedAt": "2026-12-30",
+  "region": "Piemonte"
  },
  {
   "id": "fidal-cod16381-10",
