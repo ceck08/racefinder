@@ -8954,7 +8954,8 @@
   "distanceKm": 42.195,
   "id": "aims-zagreb-marathon-half-and-10k-2027-10-10-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.zagreb-marathon.com"
  },
  {
   "title": "International Thessaloniki Night Halfmarathon, 10K, 5K & 1 Mile",
@@ -8965,7 +8966,8 @@
   "distanceKm": 1.609344,
   "id": "aims-international-thessaloniki-night-halfmarathon-10k-5k-1-mile-2027-10-16-1.609344",
   "distance": "1.609344",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.thesshalfmarathon.org"
  },
  {
   "id": "aims-international-thessaloniki-night-halfmarathon-10k-5k-1-mile-2027-10-16-10",
@@ -8986,7 +8988,8 @@
   "distanceKm": 5.0,
   "id": "aims-international-thessaloniki-night-halfmarathon-10k-5k-1-mile-2027-10-16-5",
   "distance": "5",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.thesshalfmarathon.org"
  },
  {
   "id": "aims-international-thessaloniki-night-halfmarathon-10k-5k-1-mile-2027-10-16-half",
@@ -9046,7 +9049,8 @@
   "distanceKm": 42.195,
   "id": "aims-great-welsh-marathon-2027-10-17-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.greatwelshmarathon.co.uk"
  },
  {
   "id": "aims-great-welsh-marathon-events-2027-10-17-half",
