@@ -4839,7 +4839,7 @@
   "date": "2027-05-08",
   "distance": "10",
   "distanceKm": 10.0,
-  "source": "https://www.fidal.it/calendario/IV%5E-La-Dieciminla-del-Faro/COD16841",
+  "source": "https://www.fidal.it/calendario/IV%5E-La-Diecimila-del-Faro/COD16841",
   "sourceId": "COD16841",
   "provider": "fidal",
   "addedAt": "2026-12-06",
@@ -9213,7 +9213,8 @@
   "distanceKm": 42.195,
   "id": "aims-tui-palma-marathon-mallorca-2027-10-17-marathon",
   "distance": "marathon",
-  "addedAt": "2026-12-06"
+  "addedAt": "2026-12-06",
+  "website": "https://www.palmademallorcamarathon.com/english"
  },
  {
   "id": "fidal-cod16436-10",
@@ -9375,7 +9376,8 @@
   "id": "aims-26th-lotto-poznan-marathon-2027-10-24-marathon",
   "distance": "marathon",
   "city": "Poznań",
-  "addedAt": "2026-12-18"
+  "addedAt": "2026-12-18",
+  "website": "https://www.marathon.poznan.pl"
  },
  {
   "id": "piemonte-54-giro-delle-cascine-2027-10-24-10",
